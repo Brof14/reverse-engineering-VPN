@@ -1,0 +1,5357 @@
+{
+ "name": "DUCK VPN | Новости",
+ "type": "public_channel",
+ "id": 1442059727,
+ "messages": [
+  {
+   "id": 1,
+   "type": "service",
+   "date": "2019-11-30T19:12:23",
+   "date_unixtime": "1575115943",
+   "actor": "DUCK VPN | Новости",
+   "actor_id": "channel1442059727",
+   "action": "create_channel",
+   "title": "jjkm",
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 6,
+   "type": "message",
+   "date": "2025-12-16T12:54:43",
+   "date_unixtime": "1765864483",
+   "edited": "2026-01-17T00:23:40",
+   "edited_unixtime": "1768584220",
+   "from": "DUCK VPN | Новости",
+   "from_id": "channel1442059727",
+   "text": [
+    {
+     "type": "custom_emoji",
+     "text": "📰",
+     "document_id": ""
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "custom_emoji",
+     "text": "📰",
+     "document_id": ""
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 32,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "⚡"
+     }
+    ]
+  },
+  {
+   "id": 7,
+   "type": "message",
+   "date": "2025-12-16T12:55:20",
+   "date_unixtime": "1765864520",
+   "edited": "2026-01-08T04:23:00",
+   "edited_unixtime": "1767820980",
+   "from": "DUCK VPN | Новости",
+   "from_id": "channel1442059727",
+   "text": [
+    {
+     "type": "bold",
+     "text": "⚡️FAQ "
+    },
+    "—  не работает впн?\n\nОсновные решения проблем:\n\n• ",
+    {
+     "type": "text_link",
+     "text": "Не добавляется ключ в программу",
+     "href": "https://telegra.ph/Ne-dobavlyaetsya-klyuch-v-programmu-01-05"
+    },
+    "\n\n• ",
+    {
+     "type": "text_link",
+     "text": "После оплаты VPN перестал работать",
+     "href": "https://telegra.ph/Posle-oplaty-ne-rabotaet-VPN-01-05"
+    },
+    "\n\n• ",
+    {
+     "type": "text_link",
+     "text": "Ошибка MSVCP140.dll или VCRUNTIME140.dll",
+     "href": "https://telegra.ph/Oshibka-MSVCP140dll-ili-VCRUNTIME140dll-01-05"
+    },
+    "\n\n• ",
+    {
+     "type": "text_link",
+     "text": "VPN подключён, но интернет не работает (Nekoray",
+     "href": "https://telegra.ph/VPN-podklyuchyon-no-internet-ne-rabotaet-Nekoray-01-05"
+    },
+    ")\n\n• ",
+    {
+     "type": "text_link",
+     "text": "Ошибка \"LoadConfig\" / \"порт занят\" / \"bind\"",
+     "href": "https://telegra.ph/Oshibka-LoadConfig--port-zanyat--bind-01-05"
+    },
+    "\n\n• ",
+    {
+     "type": "text_link",
+     "text": "Ошибка \"Operation canceled\" при добавлении ключа",
+     "href": "https://telegra.ph/Oshibka-Operation-canceled-pri-dobavlenii-klyucha-01-05"
+    },
+    "\n\n• ",
+    {
+     "type": "text_link",
+     "text": "Серверы показывают \"Н/А\" или \"N/A\"",
+     "href": "https://telegra.ph/Servery-pokazyvayut-NA-ili-NA-01-05"
+    },
+    "\n\n• ",
+    {
+     "type": "text_link",
+     "text": "Приложение / Программа не запускается",
+     "href": "https://telegra.ph/Prilozhenie-ne-zapuskaetsya-01-05"
+    },
+    "\n\n• ",
+    {
+     "type": "text_link",
+     "text": "Сайты работают, а программы/игры не работают через VPN",
+     "href": "https://telegra.ph/Sajty-rabotayut-a-programmyigry-ne-rabotayut-cherez-VPN-01-05"
+    },
+    "\n\n• ",
+    {
+     "type": "text_link",
+     "text": "VPN не работает на ПК",
+     "href": "https://telegra.ph/VPN-ne-rabotaet-na-PK-01-05"
+    },
+    "\n\n\n\n\n• ",
+    {
+     "type": "text_link",
+     "text": "TikTok показывает старые видео",
+     "href": "https://telegra.ph/TikTok-pokazyvaet-starye-video-01-05"
+    },
+    "\n\n• ",
+    {
+     "type": "text_link",
+     "text": "Не получил бонус за приглашение друга",
+     "href": "https://telegra.ph/Ne-poluchil-bonus-za-priglashenie-druga-01-05"
+    },
+    "\n\n• ",
+    {
+     "type": "text_link",
+     "text": "Сколько устройств можно подключить на 1 ключ",
+     "href": "https://telegra.ph/Na-skolko-ustrojstv-rabotaet-klyuch-01-05"
+    },
+    "\n\n• ",
+    {
+     "type": "text_link",
+     "text": "Снимут ли деньги автоматически?",
+     "href": "https://telegra.ph/Snimut-li-dengi-avtomaticheski-01-05"
+    },
+    "\n\n• ",
+    {
+     "type": "text_link",
+     "text": "Высокий пинг в играх / лаги / нестабильное соединение",
+     "href": "https://telegra.ph/Vysokij-ping-v-igrah--lagi--nestabilnoe-soedinenie-01-05"
+    },
+    "\n\n\nАктуальная ссылка бота.\n\n\n",
+    {
+     "type": "text_link",
+     "text": "@duckvpn_robot",
+     "href": "https://t.me/DuckVPN_robot?start=c_ar6gvd01"
+    },
+    "\n\n",
+    {
+     "type": "custom_emoji",
+     "text": "🔥",
+     "document_id": ""
+    },
+    "После подключения, если все равно не работает — тестируйте разные локации!"
+   ],
+   "text_entities": [
+    {
+     "type": "bold",
+     "text": "⚡️FAQ "
+    },
+    {
+     "type": "plain",
+     "text": "—  не работает впн?\n\nОсновные решения проблем:\n\n• "
+    },
+    {
+     "type": "text_link",
+     "text": "Не добавляется ключ в программу",
+     "href": "https://telegra.ph/Ne-dobavlyaetsya-klyuch-v-programmu-01-05"
+    },
+    {
+     "type": "plain",
+     "text": "\n\n• "
+    },
+    {
+     "type": "text_link",
+     "text": "После оплаты VPN перестал работать",
+     "href": "https://telegra.ph/Posle-oplaty-ne-rabotaet-VPN-01-05"
+    },
+    {
+     "type": "plain",
+     "text": "\n\n• "
+    },
+    {
+     "type": "text_link",
+     "text": "Ошибка MSVCP140.dll или VCRUNTIME140.dll",
+     "href": "https://telegra.ph/Oshibka-MSVCP140dll-ili-VCRUNTIME140dll-01-05"
+    },
+    {
+     "type": "plain",
+     "text": "\n\n• "
+    },
+    {
+     "type": "text_link",
+     "text": "VPN подключён, но интернет не работает (Nekoray",
+     "href": "https://telegra.ph/VPN-podklyuchyon-no-internet-ne-rabotaet-Nekoray-01-05"
+    },
+    {
+     "type": "plain",
+     "text": ")\n\n• "
+    },
+    {
+     "type": "text_link",
+     "text": "Ошибка \"LoadConfig\" / \"порт занят\" / \"bind\"",
+     "href": "https://telegra.ph/Oshibka-LoadConfig--port-zanyat--bind-01-05"
+    },
+    {
+     "type": "plain",
+     "text": "\n\n• "
+    },
+    {
+     "type": "text_link",
+     "text": "Ошибка \"Operation canceled\" при добавлении ключа",
+     "href": "https://telegra.ph/Oshibka-Operation-canceled-pri-dobavlenii-klyucha-01-05"
+    },
+    {
+     "type": "plain",
+     "text": "\n\n• "
+    },
+    {
+     "type": "text_link",
+     "text": "Серверы показывают \"Н/А\" или \"N/A\"",
+     "href": "https://telegra.ph/Servery-pokazyvayut-NA-ili-NA-01-05"
+    },
+    {
+     "type": "plain",
+     "text": "\n\n• "
+    },
+    {
+     "type": "text_link",
+     "text": "Приложение / Программа не запускается",
+     "href": "https://telegra.ph/Prilozhenie-ne-zapuskaetsya-01-05"
+    },
+    {
+     "type": "plain",
+     "text": "\n\n• "
+    },
+    {
+     "type": "text_link",
+     "text": "Сайты работают, а программы/игры не работают через VPN",
+     "href": "https://telegra.ph/Sajty-rabotayut-a-programmyigry-ne-rabotayut-cherez-VPN-01-05"
+    },
+    {
+     "type": "plain",
+     "text": "\n\n• "
+    },
+    {
+     "type": "text_link",
+     "text": "VPN не работает на ПК",
+     "href": "https://telegra.ph/VPN-ne-rabotaet-na-PK-01-05"
+    },
+    {
+     "type": "plain",
+     "text": "\n\n\n\n\n• "
+    },
+    {
+     "type": "text_link",
+     "text": "TikTok показывает старые видео",
+     "href": "https://telegra.ph/TikTok-pokazyvaet-starye-video-01-05"
+    },
+    {
+     "type": "plain",
+     "text": "\n\n• "
+    },
+    {
+     "type": "text_link",
+     "text": "Не получил бонус за приглашение друга",
+     "href": "https://telegra.ph/Ne-poluchil-bonus-za-priglashenie-druga-01-05"
+    },
+    {
+     "type": "plain",
+     "text": "\n\n• "
+    },
+    {
+     "type": "text_link",
+     "text": "Сколько устройств можно подключить на 1 ключ",
+     "href": "https://telegra.ph/Na-skolko-ustrojstv-rabotaet-klyuch-01-05"
+    },
+    {
+     "type": "plain",
+     "text": "\n\n• "
+    },
+    {
+     "type": "text_link",
+     "text": "Снимут ли деньги автоматически?",
+     "href": "https://telegra.ph/Snimut-li-dengi-avtomaticheski-01-05"
+    },
+    {
+     "type": "plain",
+     "text": "\n\n• "
+    },
+    {
+     "type": "text_link",
+     "text": "Высокий пинг в играх / лаги / нестабильное соединение",
+     "href": "https://telegra.ph/Vysokij-ping-v-igrah--lagi--nestabilnoe-soedinenie-01-05"
+    },
+    {
+     "type": "plain",
+     "text": "\n\n\nАктуальная ссылка бота.\n\n\n"
+    },
+    {
+     "type": "text_link",
+     "text": "@duckvpn_robot",
+     "href": "https://t.me/DuckVPN_robot?start=c_ar6gvd01"
+    },
+    {
+     "type": "plain",
+     "text": "\n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🔥",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": "После подключения, если все равно не работает — тестируйте разные локации!"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 65,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 12,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 8,
+      "emoji": "🔥"
+     },
+     {
+      "type": "emoji",
+      "count": 6,
+      "emoji": "⚡"
+     },
+     {
+      "type": "emoji",
+      "count": 4,
+      "emoji": "👻"
+     }
+    ]
+  },
+  {
+   "id": 8,
+   "type": "message",
+   "date": "2026-01-07T20:57:09",
+   "date_unixtime": "1767794229",
+   "edited": "2026-01-08T04:22:53",
+   "edited_unixtime": "1767820973",
+   "from": "DUCK VPN | Новости",
+   "from_id": "channel1442059727",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "video.mp4",
+   "file_size": 307447,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 13221,
+   "media_type": "animation",
+   "mime_type": "video/mp4",
+   "duration_seconds": 3,
+   "width": 848,
+   "height": 560,
+   "text": [
+    {
+     "type": "bold",
+     "text": "Один ключ — три устройства"
+    },
+    "\n\nЗнали, что ваш ключ ",
+    {
+     "type": "text_link",
+     "text": "DUCK VPN",
+     "href": "https://t.me/DuckVPN_robot?start=c_ar6gvd01"
+    },
+    " работает сразу на 3 устройствах?\n\nСидите с компьютера? \n\nПодключите ещё телефон и планшет.\n\nКак подключить второе устройство → ",
+    {
+     "type": "bot_command",
+     "text": "/start"
+    },
+    " в боте → Настроить VPN\n\n",
+    {
+     "type": "text_link",
+     "text": "DUCK VPN",
+     "href": "https://t.me/DuckVPN_robot?start=c_ar6gvd01"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "bold",
+     "text": "Один ключ — три устройства"
+    },
+    {
+     "type": "plain",
+     "text": "\n\nЗнали, что ваш ключ "
+    },
+    {
+     "type": "text_link",
+     "text": "DUCK VPN",
+     "href": "https://t.me/DuckVPN_robot?start=c_ar6gvd01"
+    },
+    {
+     "type": "plain",
+     "text": " работает сразу на 3 устройствах?\n\nСидите с компьютера? \n\nПодключите ещё телефон и планшет.\n\nКак подключить второе устройство → "
+    },
+    {
+     "type": "bot_command",
+     "text": "/start"
+    },
+    {
+     "type": "plain",
+     "text": " в боте → Настроить VPN\n\n"
+    },
+    {
+     "type": "text_link",
+     "text": "DUCK VPN",
+     "href": "https://t.me/DuckVPN_robot?start=c_ar6gvd01"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 30,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 15,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 4,
+      "emoji": "🔥"
+     },
+     {
+      "type": "emoji",
+      "count": 3,
+      "emoji": "👻"
+     }
+    ]
+  },
+  {
+   "id": 12,
+   "type": "message",
+   "date": "2026-01-14T12:29:34",
+   "date_unixtime": "1768368574",
+   "edited": "2026-01-14T18:28:40",
+   "edited_unixtime": "1768390120",
+   "from": "DUCK VPN | Новости",
+   "from_id": "channel1442059727",
+   "text": [
+    {
+     "type": "custom_emoji",
+     "text": "📲",
+     "document_id": ""
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "custom_emoji",
+     "text": "📲",
+     "document_id": ""
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 21,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 5,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🤔"
+     }
+    ]
+  },
+  {
+   "id": 14,
+   "type": "message",
+   "date": "2026-01-14T22:59:10",
+   "date_unixtime": "1768406350",
+   "edited": "2026-01-14T23:09:51",
+   "edited_unixtime": "1768406991",
+   "from": "DUCK VPN | Новости",
+   "from_id": "channel1442059727",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 15152,
+   "width": 1280,
+   "height": 178,
+   "text": [
+    "🇹🇷 ",
+    {
+     "type": "bold",
+     "text": "Новая локация "
+    },
+    "\n\nМного получали обращений с просьбой добавить Турцию. \n\nНажмите 🔄 и она появится в списках.\n\n",
+    {
+     "type": "text_link",
+     "text": "DUCK VPN",
+     "href": "https://t.me/DuckVPN_robot?start=c_ar6gvd01"
+    },
+    " — Наш Бот"
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "🇹🇷 "
+    },
+    {
+     "type": "bold",
+     "text": "Новая локация "
+    },
+    {
+     "type": "plain",
+     "text": "\n\nМного получали обращений с просьбой добавить Турцию. \n\nНажмите 🔄 и она появится в списках.\n\n"
+    },
+    {
+     "type": "text_link",
+     "text": "DUCK VPN",
+     "href": "https://t.me/DuckVPN_robot?start=c_ar6gvd01"
+    },
+    {
+     "type": "plain",
+     "text": " — Наш Бот"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 49,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 23,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 3,
+      "emoji": "🥰"
+     },
+     {
+      "type": "emoji",
+      "count": 3,
+      "emoji": "👻"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🔥"
+     }
+    ]
+  },
+  {
+   "id": 16,
+   "type": "message",
+   "date": "2026-01-17T16:12:08",
+   "date_unixtime": "1768641128",
+   "edited": "2026-01-17T16:14:09",
+   "edited_unixtime": "1768641249",
+   "from": "DUCK VPN | Новости",
+   "from_id": "channel1442059727",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "video.mp4",
+   "file_size": 351162,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 11473,
+   "media_type": "animation",
+   "mime_type": "video/mp4",
+   "duration_seconds": 3,
+   "width": 848,
+   "height": 720,
+   "text": [
+    {
+     "type": "custom_emoji",
+     "text": "🤗",
+     "document_id": ""
+    },
+    {
+     "type": "bold",
+     "text": "Как получить самую быструю скорость VPN?\n\n"
+    },
+    "— Выбрать сервер с самым низким пингом. ",
+    {
+     "type": "bold",
+     "text": "\n"
+    },
+    "\nОткройте приложение → нажмите на спидометр (happ) / URL Test (Nekoray) → смотрите на цифры.\n\nЧем ниже цифры — тем лучше!\n\nПереключитесь на сервер с меньшим числом. Готово.\n\nP.s если сервер пишет н/а — он недоступен у вас. \n\nВыбираем цифры. \n\n",
+    {
+     "type": "text_link",
+     "text": "DUCK VPN",
+     "href": "https://t.me/DuckVPN_robot?start=c_ar6gvd01"
+    },
+    " — Наш Бот"
+   ],
+   "text_entities": [
+    {
+     "type": "custom_emoji",
+     "text": "🤗",
+     "document_id": ""
+    },
+    {
+     "type": "bold",
+     "text": "Как получить самую быструю скорость VPN?\n\n"
+    },
+    {
+     "type": "plain",
+     "text": "— Выбрать сервер с самым низким пингом. "
+    },
+    {
+     "type": "bold",
+     "text": "\n"
+    },
+    {
+     "type": "plain",
+     "text": "\nОткройте приложение → нажмите на спидометр (happ) / URL Test (Nekoray) → смотрите на цифры.\n\nЧем ниже цифры — тем лучше!\n\nПереключитесь на сервер с меньшим числом. Готово.\n\nP.s если сервер пишет н/а — он недоступен у вас. \n\nВыбираем цифры. \n\n"
+    },
+    {
+     "type": "text_link",
+     "text": "DUCK VPN",
+     "href": "https://t.me/DuckVPN_robot?start=c_ar6gvd01"
+    },
+    {
+     "type": "plain",
+     "text": " — Наш Бот"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 34,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 14,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 13,
+      "emoji": "🤯"
+     },
+     {
+      "type": "emoji",
+      "count": 4,
+      "emoji": "👏"
+     }
+    ]
+  },
+  {
+   "id": 17,
+   "type": "message",
+   "date": "2026-01-17T19:44:14",
+   "date_unixtime": "1768653854",
+   "edited": "2026-01-17T19:44:41",
+   "edited_unixtime": "1768653881",
+   "from": "DUCK VPN | Новости",
+   "from_id": "channel1442059727",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "video.mp4",
+   "file_size": 356319,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 10569,
+   "media_type": "animation",
+   "mime_type": "video/mp4",
+   "duration_seconds": 3,
+   "width": 752,
+   "height": 848,
+   "text": [
+    "🔧 ",
+    {
+     "type": "bold",
+     "text": "Обновление серверов"
+    },
+    "\n\nПользователей становится больше с каждым днём. \n\nСегодня мы добавляем новые серверы, чтобы работа Duck VPN в будущем была ",
+    {
+     "type": "bold",
+     "text": "ещё стабильнее и быстрее"
+    },
+    ".\n\nВ процессе обновления соединение ",
+    {
+     "type": "bold",
+     "text": "может быть нестабильным"
+    },
+    ".\n\nЭто временно.\n\nМы ценим наших пользователей,\nпоэтому всем активным подпискам начислим бонусные",
+    {
+     "type": "bold",
+     "text": " дни"
+    },
+    ". \n\nМы продолжаем рушить стену ограниченного интернета.\n\nСпасибо, что вы с нами",
+    {
+     "type": "custom_emoji",
+     "text": "❤️",
+     "document_id": ""
+    },
+    "\n\n",
+    {
+     "type": "text_link",
+     "text": "DUCK VPN",
+     "href": "https://t.me/DuckVPN_robot?start=c_ar6gvd01"
+    },
+    " — Наш Бот"
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "🔧 "
+    },
+    {
+     "type": "bold",
+     "text": "Обновление серверов"
+    },
+    {
+     "type": "plain",
+     "text": "\n\nПользователей становится больше с каждым днём. \n\nСегодня мы добавляем новые серверы, чтобы работа Duck VPN в будущем была "
+    },
+    {
+     "type": "bold",
+     "text": "ещё стабильнее и быстрее"
+    },
+    {
+     "type": "plain",
+     "text": ".\n\nВ процессе обновления соединение "
+    },
+    {
+     "type": "bold",
+     "text": "может быть нестабильным"
+    },
+    {
+     "type": "plain",
+     "text": ".\n\nЭто временно.\n\nМы ценим наших пользователей,\nпоэтому всем активным подпискам начислим бонусные"
+    },
+    {
+     "type": "bold",
+     "text": " дни"
+    },
+    {
+     "type": "plain",
+     "text": ". \n\nМы продолжаем рушить стену ограниченного интернета.\n\nСпасибо, что вы с нами"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "❤️",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": "\n\n"
+    },
+    {
+     "type": "text_link",
+     "text": "DUCK VPN",
+     "href": "https://t.me/DuckVPN_robot?start=c_ar6gvd01"
+    },
+    {
+     "type": "plain",
+     "text": " — Наш Бот"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 77,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 14,
+      "emoji": "🔥"
+     },
+     {
+      "type": "emoji",
+      "count": 10,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 5,
+      "emoji": "🥰"
+     },
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "😁"
+     },
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "👻"
+     }
+    ]
+  },
+  {
+   "id": 18,
+   "type": "message",
+   "date": "2026-01-19T21:00:11",
+   "date_unixtime": "1768831211",
+   "edited": "2026-01-19T21:00:15",
+   "edited_unixtime": "1768831215",
+   "from": "DUCK VPN | Новости",
+   "from_id": "channel1442059727",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "AnimatedSticker.tgs",
+   "file_size": 65515,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 2800,
+   "media_type": "sticker",
+   "sticker_emoji": "❤️",
+   "mime_type": "application/x-tgsticker",
+   "width": 512,
+   "height": 512,
+   "text": "",
+   "text_entities": [],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 23,
+      "emoji": "🔥"
+     },
+     {
+      "type": "emoji",
+      "count": 9,
+      "emoji": "🤯"
+     },
+     {
+      "type": "emoji",
+      "count": 6,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "👍"
+     }
+    ]
+  },
+  {
+   "id": 19,
+   "type": "message",
+   "date": "2026-01-19T21:00:14",
+   "date_unixtime": "1768831214",
+   "edited": "2026-01-21T22:01:00",
+   "edited_unixtime": "1769007660",
+   "from": "DUCK VPN | Новости",
+   "from_id": "channel1442059727",
+   "text": [
+    {
+     "type": "bold",
+     "text": "Добавили новые серверы RU и KZ"
+    },
+    "\n\nВы просили — мы сделали.\n\nБольше стабильности.\nМеньше нагрузки.\nЛучше соединение.\n\nМы слышим своих пользователей и делаем сервис лучше!\n\n",
+    {
+     "type": "text_link",
+     "text": "DUCK VPN",
+     "href": "https://t.me/DuckVPN_robot?start=c_ar6gvd01"
+    },
+    " — Наш Бот"
+   ],
+   "text_entities": [
+    {
+     "type": "bold",
+     "text": "Добавили новые серверы RU и KZ"
+    },
+    {
+     "type": "plain",
+     "text": "\n\nВы просили — мы сделали.\n\nБольше стабильности.\nМеньше нагрузки.\nЛучше соединение.\n\nМы слышим своих пользователей и делаем сервис лучше!\n\n"
+    },
+    {
+     "type": "text_link",
+     "text": "DUCK VPN",
+     "href": "https://t.me/DuckVPN_robot?start=c_ar6gvd01"
+    },
+    {
+     "type": "plain",
+     "text": " — Наш Бот"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 87,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 12,
+      "emoji": "⚡"
+     },
+     {
+      "type": "emoji",
+      "count": 12,
+      "emoji": "🤯"
+     },
+     {
+      "type": "emoji",
+      "count": 7,
+      "emoji": "🥰"
+     },
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "👻"
+     }
+    ]
+  },
+  {
+   "id": 20,
+   "type": "message",
+   "date": "2026-01-21T22:00:12",
+   "date_unixtime": "1769007612",
+   "edited": "2026-01-21T22:00:29",
+   "edited_unixtime": "1769007629",
+   "from": "DUCK VPN | Новости",
+   "from_id": "channel1442059727",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "AnimatedSticker.tgs",
+   "file_size": 15239,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 5126,
+   "media_type": "sticker",
+   "sticker_emoji": "🤓",
+   "mime_type": "application/x-tgsticker",
+   "width": 512,
+   "height": 512,
+   "text": "",
+   "text_entities": [],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 10,
+      "emoji": "🔥"
+     },
+     {
+      "type": "emoji",
+      "count": 7,
+      "emoji": "😁"
+     },
+     {
+      "type": "emoji",
+      "count": 4,
+      "emoji": "❤"
+     }
+    ]
+  },
+  {
+   "id": 22,
+   "type": "message",
+   "date": "2026-01-22T23:08:01",
+   "date_unixtime": "1769098081",
+   "edited": "2026-01-23T02:10:51",
+   "edited_unixtime": "1769109051",
+   "from": "DUCK VPN | Новости",
+   "from_id": "channel1442059727",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "video.mp4",
+   "file_size": 346427,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 14171,
+   "media_type": "animation",
+   "mime_type": "video/mp4",
+   "duration_seconds": 3,
+   "width": 848,
+   "height": 816,
+   "text": [
+    {
+     "type": "bold",
+     "text": "Ваши данные в безопасности"
+    },
+    "\n\nМы не храним логи. Не знаем, куда вы заходите, что смотрите и скачиваете.\n\nИ вам спокойнее.\nИ нам ",
+    {
+     "type": "custom_emoji",
+     "text": "🌎",
+     "document_id": ""
+    },
+    "\n\nТехнически не можем — и не хотим. \n\nНаша задача — дать вам доступ, а не следить за вами.\n\n",
+    {
+     "type": "text_link",
+     "text": "DUCK VPN",
+     "href": "https://t.me/DuckVPN_robot?start=c_ar6gvd01"
+    },
+    " — Наш Бот"
+   ],
+   "text_entities": [
+    {
+     "type": "bold",
+     "text": "Ваши данные в безопасности"
+    },
+    {
+     "type": "plain",
+     "text": "\n\nМы не храним логи. Не знаем, куда вы заходите, что смотрите и скачиваете.\n\nИ вам спокойнее.\nИ нам "
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🌎",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": "\n\nТехнически не можем — и не хотим. \n\nНаша задача — дать вам доступ, а не следить за вами.\n\n"
+    },
+    {
+     "type": "text_link",
+     "text": "DUCK VPN",
+     "href": "https://t.me/DuckVPN_robot?start=c_ar6gvd01"
+    },
+    {
+     "type": "plain",
+     "text": " — Наш Бот"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 75,
+      "emoji": "🔥"
+     },
+     {
+      "type": "emoji",
+      "count": 30,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 10,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 6,
+      "emoji": "👻"
+     },
+     {
+      "type": "emoji",
+      "count": 3,
+      "emoji": "⚡"
+     },
+     {
+      "type": "emoji",
+      "count": 3,
+      "emoji": "😁"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🤔"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🤯"
+     }
+    ]
+  },
+  {
+   "id": 23,
+   "type": "message",
+   "date": "2026-01-27T17:15:05",
+   "date_unixtime": "1769508905",
+   "edited": "2026-01-27T18:38:21",
+   "edited_unixtime": "1769513901",
+   "from": "DUCK VPN | Новости",
+   "from_id": "channel1442059727",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "AnimatedSticker.tgs",
+   "file_size": 15591,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 3722,
+   "media_type": "sticker",
+   "sticker_emoji": "✨",
+   "mime_type": "application/x-tgsticker",
+   "width": 512,
+   "height": 512,
+   "text": "",
+   "text_entities": [],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 19,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 5,
+      "emoji": "🥰"
+     },
+     {
+      "type": "emoji",
+      "count": 3,
+      "emoji": "👻"
+     },
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "❤"
+     }
+    ]
+  },
+  {
+   "id": 25,
+   "type": "message",
+   "date": "2026-01-30T23:11:09",
+   "date_unixtime": "1769789469",
+   "edited": "2026-01-30T23:11:22",
+   "edited_unixtime": "1769789482",
+   "from": "DUCK VPN | Новости",
+   "from_id": "channel1442059727",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "AnimatedSticker.tgs",
+   "file_size": 14513,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 5422,
+   "media_type": "sticker",
+   "sticker_emoji": "❤️",
+   "mime_type": "application/x-tgsticker",
+   "width": 512,
+   "height": 512,
+   "text": "",
+   "text_entities": [],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 27,
+      "emoji": "🥰"
+     },
+     {
+      "type": "emoji",
+      "count": 5,
+      "emoji": "🤯"
+     },
+     {
+      "type": "emoji",
+      "count": 3,
+      "emoji": "🔥"
+     },
+     {
+      "type": "emoji",
+      "count": 3,
+      "emoji": "👻"
+     }
+    ]
+  },
+  {
+   "id": 26,
+   "type": "message",
+   "date": "2026-01-30T23:11:12",
+   "date_unixtime": "1769789472",
+   "edited": "2026-01-30T23:12:12",
+   "edited_unixtime": "1769789532",
+   "from": "DUCK VPN | Новости",
+   "from_id": "channel1442059727",
+   "text": [
+    {
+     "type": "bold",
+     "text": "Люди, которые ценят себя, выбирают комфорт."
+    },
+    "\n\nБольшинство постоянно сталкиваются с проблемами VPN, то грузит слабо, то вообще перестает работать…\n\nКаждая такая мелочь раздражает, выматывает и отнимает время, которое можно потратить на что-то важное.\n\nМы ценим наших клиентов.\nСлушаем, улучшаем сервис, делаем так, чтобы всё работало стабильно.\n\nИ знаете что? \nОни отвечают нам тем же.\n\nОни выбирают нас снова и снова, рекомендуют друзьям, просто потому что им удобно и спокойно.\n\nКогда есть взаимная забота — комфорт приходит сам собой.\n\nСпасибо, что вы с нами",
+    {
+     "type": "custom_emoji",
+     "text": "❤️",
+     "document_id": ""
+    },
+    "\n\n",
+    {
+     "type": "text_link",
+     "text": "DUCK VPN",
+     "href": "https://t.me/DuckVPN_robot?start=c_ar6gvd01"
+    },
+    " — Наш Бот"
+   ],
+   "text_entities": [
+    {
+     "type": "bold",
+     "text": "Люди, которые ценят себя, выбирают комфорт."
+    },
+    {
+     "type": "plain",
+     "text": "\n\nБольшинство постоянно сталкиваются с проблемами VPN, то грузит слабо, то вообще перестает работать…\n\nКаждая такая мелочь раздражает, выматывает и отнимает время, которое можно потратить на что-то важное.\n\nМы ценим наших клиентов.\nСлушаем, улучшаем сервис, делаем так, чтобы всё работало стабильно.\n\nИ знаете что? \nОни отвечают нам тем же.\n\nОни выбирают нас снова и снова, рекомендуют друзьям, просто потому что им удобно и спокойно.\n\nКогда есть взаимная забота — комфорт приходит сам собой.\n\nСпасибо, что вы с нами"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "❤️",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": "\n\n"
+    },
+    {
+     "type": "text_link",
+     "text": "DUCK VPN",
+     "href": "https://t.me/DuckVPN_robot?start=c_ar6gvd01"
+    },
+    {
+     "type": "plain",
+     "text": " — Наш Бот"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 67,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 12,
+      "emoji": "🥰"
+     },
+     {
+      "type": "emoji",
+      "count": 8,
+      "emoji": "🔥"
+     },
+     {
+      "type": "emoji",
+      "count": 5,
+      "emoji": "👏"
+     },
+     {
+      "type": "emoji",
+      "count": 3,
+      "emoji": "⚡"
+     }
+    ]
+  },
+  {
+   "id": 28,
+   "type": "message",
+   "date": "2026-02-09T12:00:53",
+   "date_unixtime": "1770613253",
+   "edited": "2026-02-09T19:09:21",
+   "edited_unixtime": "1770638961",
+   "from": "DUCK VPN | Новости",
+   "from_id": "channel1442059727",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "AnimatedSticker.tgs",
+   "file_size": 13047,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 4706,
+   "media_type": "sticker",
+   "sticker_emoji": "✂️",
+   "mime_type": "application/x-tgsticker",
+   "width": 512,
+   "height": 512,
+   "text": "",
+   "text_entities": [],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 3,
+      "emoji": "🔥"
+     },
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "❤"
+     }
+    ]
+  },
+  {
+   "id": 29,
+   "type": "message",
+   "date": "2026-02-09T12:00:54",
+   "date_unixtime": "1770613254",
+   "edited": "2026-02-09T14:09:18",
+   "edited_unixtime": "1770620958",
+   "from": "DUCK VPN | Новости",
+   "from_id": "channel1442059727",
+   "text": "⚡️Добавили +80 серверов в нашем сервисе. \n\nТеперь работа сервиса будет еще стабильнее.",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "⚡️Добавили +80 серверов в нашем сервисе. \n\nТеперь работа сервиса будет еще стабильнее."
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 33,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 9,
+      "emoji": "🔥"
+     },
+     {
+      "type": "emoji",
+      "count": 5,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "⚡"
+     }
+    ]
+  },
+  {
+   "id": 30,
+   "type": "message",
+   "date": "2026-02-09T12:22:11",
+   "date_unixtime": "1770614531",
+   "edited": "2026-02-13T04:32:36",
+   "edited_unixtime": "1770931956",
+   "from": "DUCK VPN | Новости",
+   "from_id": "channel1442059727",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 50017,
+   "width": 1112,
+   "height": 815,
+   "text": [
+    {
+     "type": "bold",
+     "text": "⚡️У друга перестал работать его VPN? "
+    },
+    "\n\nПригласи его по своей реферальной ссылке и получи 60 рублей.\n\n",
+    {
+     "type": "text_link",
+     "text": "DUCK VPN",
+     "href": "https://t.me/DuckVPN_robot?start=c_ar6gvd01"
+    },
+    " — Наш Бот\n\n",
+    {
+     "type": "italic",
+     "text": "P.s извините за два сообщения подряд. Сегодня проходила активная ночь борьбы с блокировками"
+    },
+    "."
+   ],
+   "text_entities": [
+    {
+     "type": "bold",
+     "text": "⚡️У друга перестал работать его VPN? "
+    },
+    {
+     "type": "plain",
+     "text": "\n\nПригласи его по своей реферальной ссылке и получи 60 рублей.\n\n"
+    },
+    {
+     "type": "text_link",
+     "text": "DUCK VPN",
+     "href": "https://t.me/DuckVPN_robot?start=c_ar6gvd01"
+    },
+    {
+     "type": "plain",
+     "text": " — Наш Бот\n\n"
+    },
+    {
+     "type": "italic",
+     "text": "P.s извините за два сообщения подряд. Сегодня проходила активная ночь борьбы с блокировками"
+    },
+    {
+     "type": "plain",
+     "text": "."
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 38,
+      "emoji": "🔥"
+     },
+     {
+      "type": "emoji",
+      "count": 8,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 8,
+      "emoji": "🥰"
+     },
+     {
+      "type": "emoji",
+      "count": 5,
+      "emoji": "⚡"
+     },
+     {
+      "type": "emoji",
+      "count": 3,
+      "emoji": "🤔"
+     }
+    ]
+  },
+  {
+   "id": 31,
+   "type": "message",
+   "date": "2026-02-09T20:54:01",
+   "date_unixtime": "1770645241",
+   "edited": "2026-02-09T21:11:11",
+   "edited_unixtime": "1770646271",
+   "from": "DUCK VPN | Новости",
+   "from_id": "channel1442059727",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "AnimatedSticker.tgs",
+   "file_size": 9610,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 6928,
+   "media_type": "sticker",
+   "sticker_emoji": "🎤",
+   "mime_type": "application/x-tgsticker",
+   "width": 512,
+   "height": 512,
+   "text": "",
+   "text_entities": [],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 16,
+      "emoji": "⚡"
+     },
+     {
+      "type": "emoji",
+      "count": 3,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 3,
+      "emoji": "👻"
+     },
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "👏"
+     }
+    ]
+  },
+  {
+   "id": 34,
+   "type": "message",
+   "date": "2026-02-14T18:38:50",
+   "date_unixtime": "1771069130",
+   "edited": "2026-02-14T18:39:02",
+   "edited_unixtime": "1771069142",
+   "from": "DUCK VPN | Новости",
+   "from_id": "channel1442059727",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "AnimatedSticker.tgs",
+   "file_size": 3963,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 5250,
+   "media_type": "sticker",
+   "sticker_emoji": "🦸‍♂️",
+   "mime_type": "application/x-tgsticker",
+   "width": 512,
+   "height": 512,
+   "text": "",
+   "text_entities": [],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 12,
+      "emoji": "🔥"
+     },
+     {
+      "type": "emoji",
+      "count": 6,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "👻"
+     }
+    ]
+  },
+  {
+   "id": 37,
+   "type": "message",
+   "date": "2026-02-17T15:39:18",
+   "date_unixtime": "1771317558",
+   "edited": "2026-02-17T15:39:32",
+   "edited_unixtime": "1771317572",
+   "from": "DUCK VPN | Новости",
+   "from_id": "channel1442059727",
+   "reply_to_message_id": 35,
+   "text": [
+    "⚡️Телеграм будет полностью заблокирован 1 апреля — BAZA\n\nЧитайте пост и распростроняйте. \n\n",
+    {
+     "type": "text_link",
+     "text": "DUCK VPN",
+     "href": "https://t.me/DuckVPN_robot?start=c_ar6gvd01"
+    },
+    " — Наш бот"
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "⚡️Телеграм будет полностью заблокирован 1 апреля — BAZA\n\nЧитайте пост и распростроняйте. \n\n"
+    },
+    {
+     "type": "text_link",
+     "text": "DUCK VPN",
+     "href": "https://t.me/DuckVPN_robot?start=c_ar6gvd01"
+    },
+    {
+     "type": "plain",
+     "text": " — Наш бот"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 111,
+      "emoji": "🤯"
+     },
+     {
+      "type": "emoji",
+      "count": 14,
+      "emoji": "😁"
+     },
+     {
+      "type": "emoji",
+      "count": 9,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 8,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🥰"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "👏"
+     }
+    ]
+  },
+  {
+   "id": 38,
+   "type": "message",
+   "date": "2026-02-26T16:27:48",
+   "date_unixtime": "1772098068",
+   "edited": "2026-02-26T16:29:00",
+   "edited_unixtime": "1772098140",
+   "from": "DUCK VPN | Новости",
+   "from_id": "channel1442059727",
+   "text": [
+    "🛠️",
+    {
+     "type": "bold",
+     "text": "Технические работы"
+    },
+    "\n\n  Временно не добавляется ключ в приложении. \n\nИдет мощная DDOS атака. \n\nУ действующих подписок все работает в штатном режиме, но могут быть легкие перебои. \n\nРаботаем над стабилизацией ситуации."
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "🛠️"
+    },
+    {
+     "type": "bold",
+     "text": "Технические работы"
+    },
+    {
+     "type": "plain",
+     "text": "\n\n  Временно не добавляется ключ в приложении. \n\nИдет мощная DDOS атака. \n\nУ действующих подписок все работает в штатном режиме, но могут быть легкие перебои. \n\nРаботаем над стабилизацией ситуации."
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 90,
+      "emoji": "🔥"
+     },
+     {
+      "type": "emoji",
+      "count": 38,
+      "emoji": "🤯"
+     },
+     {
+      "type": "emoji",
+      "count": 17,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 8,
+      "emoji": "⚡"
+     },
+     {
+      "type": "emoji",
+      "count": 4,
+      "emoji": "👻"
+     },
+     {
+      "type": "emoji",
+      "count": 3,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "😁"
+     },
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "🤔"
+     }
+    ]
+  },
+  {
+   "id": 39,
+   "type": "message",
+   "date": "2026-02-26T17:58:04",
+   "date_unixtime": "1772103484",
+   "edited": "2026-02-26T17:58:11",
+   "edited_unixtime": "1772103491",
+   "from": "DUCK VPN | Новости",
+   "from_id": "channel1442059727",
+   "text": [
+    {
+     "type": "custom_emoji",
+     "text": "💪",
+     "document_id": ""
+    },
+    "Продолжаем работу в штатном режиме!\n\n",
+    {
+     "type": "text_link",
+     "text": "DUCK VPN",
+     "href": "https://t.me/DuckVPN_robot?start=c_ar6gvd01"
+    },
+    " — Наш бот"
+   ],
+   "text_entities": [
+    {
+     "type": "custom_emoji",
+     "text": "💪",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": "Продолжаем работу в штатном режиме!\n\n"
+    },
+    {
+     "type": "text_link",
+     "text": "DUCK VPN",
+     "href": "https://t.me/DuckVPN_robot?start=c_ar6gvd01"
+    },
+    {
+     "type": "plain",
+     "text": " — Наш бот"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 57,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 22,
+      "emoji": "🔥"
+     },
+     {
+      "type": "emoji",
+      "count": 7,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 6,
+      "emoji": "⚡"
+     }
+    ]
+  },
+  {
+   "id": 41,
+   "type": "message",
+   "date": "2026-03-06T21:34:07",
+   "date_unixtime": "1772807647",
+   "edited": "2026-03-07T01:34:40",
+   "edited_unixtime": "1772822080",
+   "from": "DUCK VPN | Новости",
+   "from_id": "channel1442059727",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "AnimatedSticker.tgs",
+   "file_size": 9204,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 3280,
+   "media_type": "sticker",
+   "sticker_emoji": "↗️",
+   "mime_type": "application/x-tgsticker",
+   "width": 512,
+   "height": 512,
+   "text": "",
+   "text_entities": [],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 10,
+      "emoji": "❤"
+     }
+    ]
+  },
+  {
+   "id": 43,
+   "type": "message",
+   "date": "2026-03-08T15:53:01",
+   "date_unixtime": "1772959981",
+   "edited": "2026-03-08T15:54:03",
+   "edited_unixtime": "1772960043",
+   "from": "DUCK VPN | Новости",
+   "from_id": "channel1442059727",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "AnimatedSticker.tgs",
+   "file_size": 14513,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 5422,
+   "media_type": "sticker",
+   "sticker_emoji": "❤️",
+   "mime_type": "application/x-tgsticker",
+   "width": 512,
+   "height": 512,
+   "text": "",
+   "text_entities": [],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 17,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 4,
+      "emoji": "👻"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🔥"
+     }
+    ]
+  },
+  {
+   "id": 44,
+   "type": "message",
+   "date": "2026-03-08T15:53:05",
+   "date_unixtime": "1772959985",
+   "edited": "2026-03-10T15:55:10",
+   "edited_unixtime": "1773132910",
+   "from": "DUCK VPN | Новости",
+   "from_id": "channel1442059727",
+   "text": [
+    "В этот праздник мы решили сделать ",
+    {
+     "type": "bold",
+     "text": "скидки на подписку"
+    },
+    ".\n\nТакие акции у нас бывают нечасто, поэтому сейчас сервис можно подключить ",
+    {
+     "type": "bold",
+     "text": "чуть выгоднее обычного"
+    },
+    ".\n\nТакже мы проводим небольшой розыгрыш:\n\n— 15 подписок на 6 месяцев\n— 15 премиум-подарков\n\nДля участия:\n— подпишитесь на канал\n— нажмите кнопку ",
+    {
+     "type": "bold",
+     "text": "«Участвую»"
+    },
+    "\n\nПобедителей выберем случайным образом.\n\nНе упустите момент."
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "В этот праздник мы решили сделать "
+    },
+    {
+     "type": "bold",
+     "text": "скидки на подписку"
+    },
+    {
+     "type": "plain",
+     "text": ".\n\nТакие акции у нас бывают нечасто, поэтому сейчас сервис можно подключить "
+    },
+    {
+     "type": "bold",
+     "text": "чуть выгоднее обычного"
+    },
+    {
+     "type": "plain",
+     "text": ".\n\nТакже мы проводим небольшой розыгрыш:\n\n— 15 подписок на 6 месяцев\n— 15 премиум-подарков\n\nДля участия:\n— подпишитесь на канал\n— нажмите кнопку "
+    },
+    {
+     "type": "bold",
+     "text": "«Участвую»"
+    },
+    {
+     "type": "plain",
+     "text": "\n\nПобедителей выберем случайным образом.\n\nНе упустите момент."
+    }
+   ],
+   "inline_bot_buttons": [
+    [
+     {
+      "type": "url",
+      "text": "Результаты (1153)",
+      "data": "https://t.me/randombeast_bot/devapp?startapp=a46dab69-f56f-4577-a8e2-dc4d6a25199e&startApp=a46dab69-f56f-4577-a8e2-dc4d6a25199e"
+     }
+    ]
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 87,
+      "emoji": "🔥"
+     },
+     {
+      "type": "emoji",
+      "count": 34,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 10,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 10,
+      "emoji": "🤯"
+     },
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "🥰"
+     }
+    ]
+  },
+  {
+   "id": 45,
+   "type": "message",
+   "date": "2026-03-10T15:55:09",
+   "date_unixtime": "1773132909",
+   "edited": "2026-03-10T22:28:09",
+   "edited_unixtime": "1773156489",
+   "from": "DUCK VPN | Новости",
+   "from_id": "channel1442059727",
+   "reply_to_message_id": 44,
+   "text": [
+    "🎉 ",
+    {
+     "type": "bold",
+     "text": "Розыгрыш завершен!\n\nС целью защиты от спама и возможных мошеннических схем "
+    },
+    "— ",
+    {
+     "type": "bold",
+     "text": "скрыли победителей.\n\nСвяжемся в ближайшее время"
+    },
+    ".\n\n",
+    {
+     "type": "text_link",
+     "text": "DUCK VPN",
+     "href": "https://t.me/DuckVPN_robot?start=c_ar6gvd01"
+    },
+    " — наш бот"
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "🎉 "
+    },
+    {
+     "type": "bold",
+     "text": "Розыгрыш завершен!\n\nС целью защиты от спама и возможных мошеннических схем "
+    },
+    {
+     "type": "plain",
+     "text": "— "
+    },
+    {
+     "type": "bold",
+     "text": "скрыли победителей.\n\nСвяжемся в ближайшее время"
+    },
+    {
+     "type": "plain",
+     "text": ".\n\n"
+    },
+    {
+     "type": "text_link",
+     "text": "DUCK VPN",
+     "href": "https://t.me/DuckVPN_robot?start=c_ar6gvd01"
+    },
+    {
+     "type": "plain",
+     "text": " — наш бот"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 58,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 12,
+      "emoji": "👏"
+     },
+     {
+      "type": "emoji",
+      "count": 8,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 7,
+      "emoji": "🤯"
+     },
+     {
+      "type": "emoji",
+      "count": 6,
+      "emoji": "🤔"
+     }
+    ]
+  },
+  {
+   "id": 46,
+   "type": "message",
+   "date": "2026-03-11T00:16:38",
+   "date_unixtime": "1773162998",
+   "edited": "2026-03-11T00:19:57",
+   "edited_unixtime": "1773163197",
+   "from": "DUCK VPN | Новости",
+   "from_id": "channel1442059727",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "AnimatedSticker.tgs",
+   "file_size": 9610,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 6928,
+   "media_type": "sticker",
+   "sticker_emoji": "🎙",
+   "mime_type": "application/x-tgsticker",
+   "width": 512,
+   "height": 512,
+   "text": "",
+   "text_entities": [],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 7,
+      "emoji": "🔥"
+     },
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "❤"
+     }
+    ]
+  },
+  {
+   "id": 47,
+   "type": "message",
+   "date": "2026-03-11T00:16:40",
+   "date_unixtime": "1773163000",
+   "edited": "2026-03-12T04:26:13",
+   "edited_unixtime": "1773264373",
+   "from": "DUCK VPN | Новости",
+   "from_id": "channel1442059727",
+   "text": [
+    {
+     "type": "bold",
+     "text": "На наши серверы идёт мощная DDoS-атака"
+    },
+    ". \n\nВозможны перебои в работе сервиса.\n\nКоманда уже работает над устранением. Держим вас в курсе.\n\nUPD. 70% серверов восстановили\n\n\n\nСпасибо за терпение 🙏"
+   ],
+   "text_entities": [
+    {
+     "type": "bold",
+     "text": "На наши серверы идёт мощная DDoS-атака"
+    },
+    {
+     "type": "plain",
+     "text": ". \n\nВозможны перебои в работе сервиса.\n\nКоманда уже работает над устранением. Держим вас в курсе.\n\nUPD. 70% серверов восстановили\n\n\n\nСпасибо за терпение 🙏"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 86,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 35,
+      "emoji": "🤯"
+     },
+     {
+      "type": "emoji",
+      "count": 24,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 4,
+      "emoji": "⚡"
+     },
+     {
+      "type": "emoji",
+      "count": 4,
+      "emoji": "👻"
+     },
+     {
+      "type": "emoji",
+      "count": 3,
+      "emoji": "👏"
+     },
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "🔥"
+     },
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "🤔"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "😁"
+     }
+    ]
+  },
+  {
+   "id": 48,
+   "type": "message",
+   "date": "2026-03-11T00:27:24",
+   "date_unixtime": "1773163644",
+   "edited": "2026-03-12T04:26:41",
+   "edited_unixtime": "1773264401",
+   "from": "DUCK VPN | Новости",
+   "from_id": "channel1442059727",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "video.mp4",
+   "file_size": 351162,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 11473,
+   "media_type": "animation",
+   "mime_type": "video/mp4",
+   "duration_seconds": 3,
+   "width": 848,
+   "height": 720,
+   "text": [
+    {
+     "type": "bold",
+     "text": "Как найти рабочий сервер. Пинг.\n"
+    },
+    "\nОткройте приложение → нажмите на: \n",
+    {
+     "type": "blockquote",
+     "text": "спидометр (happ)   /   URL Test (Nekoray) ",
+     "collapsed": false
+    },
+    "\n\nИ смотрите на цифры.\nЧем ниже цифры — тем лучше!\n\nПереключитесь на сервер с меньшим числом. Готово.\n\nP.s если сервер пишет н/а — он недоступен у вас из-за атаки.\n\nUpd 75% серверов восстановили"
+   ],
+   "text_entities": [
+    {
+     "type": "bold",
+     "text": "Как найти рабочий сервер. Пинг.\n"
+    },
+    {
+     "type": "plain",
+     "text": "\nОткройте приложение → нажмите на: \n"
+    },
+    {
+     "type": "blockquote",
+     "text": "спидометр (happ)   /   URL Test (Nekoray) ",
+     "collapsed": false
+    },
+    {
+     "type": "plain",
+     "text": "\n\nИ смотрите на цифры.\nЧем ниже цифры — тем лучше!\n\nПереключитесь на сервер с меньшим числом. Готово.\n\nP.s если сервер пишет н/а — он недоступен у вас из-за атаки.\n\nUpd 75% серверов восстановили"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 67,
+      "emoji": "🔥"
+     },
+     {
+      "type": "emoji",
+      "count": 17,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 9,
+      "emoji": "⚡"
+     },
+     {
+      "type": "emoji",
+      "count": 8,
+      "emoji": "👏"
+     },
+     {
+      "type": "emoji",
+      "count": 8,
+      "emoji": "🤔"
+     },
+     {
+      "type": "emoji",
+      "count": 6,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 6,
+      "emoji": "👻"
+     }
+    ]
+  },
+  {
+   "id": 49,
+   "type": "message",
+   "date": "2026-03-12T13:33:51",
+   "date_unixtime": "1773297231",
+   "edited": "2026-03-12T13:33:53",
+   "edited_unixtime": "1773297233",
+   "from": "DUCK VPN | Новости",
+   "from_id": "channel1442059727",
+   "text": [
+    "⚡️Если вы используете VPN на компьютере через ",
+    {
+     "type": "bold",
+     "text": "Nekoray"
+    },
+    "\n\nИногда может возникнуть ситуация, когда все сервера становятся недоступны.\n\nЭто связано с тем, что в Nekoray нет автоматического обновления подписки.\n\nСписок серверов может просто перестать обновляться.\n\nРешение простое:\nудалите старые ключи и добавьте подписку заново.\n\nНовый ключ можно получить в разделе ",
+    {
+     "type": "bold",
+     "text": "«Ключ доступа»"
+    },
+    " в боте ",
+    {
+     "type": "text_link",
+     "text": "DUCK VPN.",
+     "href": "https://t.me/DuckVPN_robot?start=c_ar6gvd01"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "⚡️Если вы используете VPN на компьютере через "
+    },
+    {
+     "type": "bold",
+     "text": "Nekoray"
+    },
+    {
+     "type": "plain",
+     "text": "\n\nИногда может возникнуть ситуация, когда все сервера становятся недоступны.\n\nЭто связано с тем, что в Nekoray нет автоматического обновления подписки.\n\nСписок серверов может просто перестать обновляться.\n\nРешение простое:\nудалите старые ключи и добавьте подписку заново.\n\nНовый ключ можно получить в разделе "
+    },
+    {
+     "type": "bold",
+     "text": "«Ключ доступа»"
+    },
+    {
+     "type": "plain",
+     "text": " в боте "
+    },
+    {
+     "type": "text_link",
+     "text": "DUCK VPN.",
+     "href": "https://t.me/DuckVPN_robot?start=c_ar6gvd01"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 65,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 13,
+      "emoji": "🤯"
+     },
+     {
+      "type": "emoji",
+      "count": 4,
+      "emoji": "👻"
+     }
+    ]
+  },
+  {
+   "id": 50,
+   "type": "message",
+   "date": "2026-03-12T21:35:42",
+   "date_unixtime": "1773326142",
+   "edited": "2026-03-12T21:35:44",
+   "edited_unixtime": "1773326144",
+   "from": "DUCK VPN | Новости",
+   "from_id": "channel1442059727",
+   "text": [
+    "Если у вас в HAPP не работает VPN, тогда перевыпустите так же ключ доступа. \n\nЗаходим в ",
+    {
+     "type": "text_link",
+     "text": "DUCK VPN",
+     "href": "https://t.me/DuckVPN_robot?start=c_ar6gvd01"
+    },
+    " —> Ключ доступа —> заменить ключ доступа. \n\nПеред этим не забудьте из приложения удалить старый ключ. \n\nНа 75% работа сервиса восстановилась.  \n\n🙏"
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Если у вас в HAPP не работает VPN, тогда перевыпустите так же ключ доступа. \n\nЗаходим в "
+    },
+    {
+     "type": "text_link",
+     "text": "DUCK VPN",
+     "href": "https://t.me/DuckVPN_robot?start=c_ar6gvd01"
+    },
+    {
+     "type": "plain",
+     "text": " —> Ключ доступа —> заменить ключ доступа. \n\nПеред этим не забудьте из приложения удалить старый ключ. \n\nНа 75% работа сервиса восстановилась.  \n\n🙏"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 89,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 25,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 11,
+      "emoji": "🤔"
+     },
+     {
+      "type": "emoji",
+      "count": 4,
+      "emoji": "🤯"
+     },
+     {
+      "type": "emoji",
+      "count": 3,
+      "emoji": "👻"
+     }
+    ]
+  },
+  {
+   "id": 51,
+   "type": "message",
+   "date": "2026-03-15T19:16:11",
+   "date_unixtime": "1773576971",
+   "edited": "2026-03-16T11:30:09",
+   "edited_unixtime": "1773635409",
+   "from": "DUCK VPN | Новости",
+   "from_id": "channel1442059727",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "AnimatedSticker.tgs",
+   "file_size": 13047,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 4706,
+   "media_type": "sticker",
+   "sticker_emoji": "✂️",
+   "mime_type": "application/x-tgsticker",
+   "width": 512,
+   "height": 512,
+   "text": "",
+   "text_entities": [],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 7,
+      "emoji": "❤"
+     }
+    ]
+  },
+  {
+   "id": 53,
+   "type": "message",
+   "date": "2026-03-26T14:01:41",
+   "date_unixtime": "1774508501",
+   "edited": "2026-03-30T16:58:59",
+   "edited_unixtime": "1774864739",
+   "from": "DUCK VPN | Новости",
+   "from_id": "channel1442059727",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 230956,
+   "width": 2560,
+   "height": 2560,
+   "text": [
+    "⚡️  VPN стал надежнее и стабильнее. \n\nНо у многих из вас всё ещё стоит старый ключ. Из-за этого VPN может тормозить или отваливаться.\n\nПроверьте себя за 30 секунд:\n\n1. Откройте бота ",
+    {
+     "type": "text_link",
+     "text": "DUCK VPN",
+     "href": "https://t.me/DuckVPN_robot?start=c_ar6gvd01"
+    },
+    "\n2. Нажмите «Ключ доступа»\n3. Посмотрите на название ключа\n\nВидите в названии ",
+    {
+     "type": "link",
+     "text": "prod.n7.homes"
+    },
+    "? Значит вы на старом сервере. Нужно обновить.\n\nНе видите ",
+    {
+     "type": "link",
+     "text": "prod.n7.homes"
+    },
+    "? Всё ок, ничего делать не нужно.\n\nКак обновить:\n\nШаг 1. В ",
+    {
+     "type": "text_link",
+     "text": "боте",
+     "href": "https://t.me/DuckVPN_robot?start=c_ar6gvd01"
+    },
+    " нажмите: Ключ доступа → Заменить ключ доступа. Бот даст новый ключ.\n\nШаг 2. Откройте приложение (Happ / Nekoray). Удалите старый ключ. Фото сверху. \n\nШаг 3. Вставьте новый ключ из бота.\n\nГотово. Разницу почувствуете сразу.\n\n❗️ Важно: старый ключ обязательно удалить из приложения, иначе оно может подключаться к нему повторно.\n\nСпасибо, что вы с нами",
+    {
+     "type": "custom_emoji",
+     "text": "🩷",
+     "document_id": ""
+    },
+    "\n\nНаш бот: ",
+    {
+     "type": "text_link",
+     "text": "DUCK VPN",
+     "href": "https://t.me/DuckVPN_robot?start=c_ar6gvd01"
+    },
+    "\nПомощь: ",
+    {
+     "type": "mention",
+     "text": "@duckvpns_support"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "⚡️  VPN стал надежнее и стабильнее. \n\nНо у многих из вас всё ещё стоит старый ключ. Из-за этого VPN может тормозить или отваливаться.\n\nПроверьте себя за 30 секунд:\n\n1. Откройте бота "
+    },
+    {
+     "type": "text_link",
+     "text": "DUCK VPN",
+     "href": "https://t.me/DuckVPN_robot?start=c_ar6gvd01"
+    },
+    {
+     "type": "plain",
+     "text": "\n2. Нажмите «Ключ доступа»\n3. Посмотрите на название ключа\n\nВидите в названии "
+    },
+    {
+     "type": "link",
+     "text": "prod.n7.homes"
+    },
+    {
+     "type": "plain",
+     "text": "? Значит вы на старом сервере. Нужно обновить.\n\nНе видите "
+    },
+    {
+     "type": "link",
+     "text": "prod.n7.homes"
+    },
+    {
+     "type": "plain",
+     "text": "? Всё ок, ничего делать не нужно.\n\nКак обновить:\n\nШаг 1. В "
+    },
+    {
+     "type": "text_link",
+     "text": "боте",
+     "href": "https://t.me/DuckVPN_robot?start=c_ar6gvd01"
+    },
+    {
+     "type": "plain",
+     "text": " нажмите: Ключ доступа → Заменить ключ доступа. Бот даст новый ключ.\n\nШаг 2. Откройте приложение (Happ / Nekoray). Удалите старый ключ. Фото сверху. \n\nШаг 3. Вставьте новый ключ из бота.\n\nГотово. Разницу почувствуете сразу.\n\n❗️ Важно: старый ключ обязательно удалить из приложения, иначе оно может подключаться к нему повторно.\n\nСпасибо, что вы с нами"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🩷",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": "\n\nНаш бот: "
+    },
+    {
+     "type": "text_link",
+     "text": "DUCK VPN",
+     "href": "https://t.me/DuckVPN_robot?start=c_ar6gvd01"
+    },
+    {
+     "type": "plain",
+     "text": "\nПомощь: "
+    },
+    {
+     "type": "mention",
+     "text": "@duckvpns_support"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 64,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 21,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 8,
+      "emoji": "🔥"
+     },
+     {
+      "type": "emoji",
+      "count": 3,
+      "emoji": "👻"
+     }
+    ]
+  },
+  {
+   "id": 54,
+   "type": "message",
+   "date": "2026-03-27T02:42:17",
+   "date_unixtime": "1774554137",
+   "edited": "2026-03-27T13:25:11",
+   "edited_unixtime": "1774592711",
+   "from": "DUCK VPN | Новости",
+   "from_id": "channel1442059727",
+   "text": "Друзья! \n\nУ кого были проблемы по замене ключа можете еще раз попробовать перевыпустить.\n\nЕсли ключ не добавляется — перевыпустите тоже. \n\n(Сначала читаем пост выше)\n\nИз-за наплыва замена была недоступна, но сейчас все стабильно. \n\nКстати, добавили одну интересную вещь. Завтра подробнее расскажем📄",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Друзья! \n\nУ кого были проблемы по замене ключа можете еще раз попробовать перевыпустить.\n\nЕсли ключ не добавляется — перевыпустите тоже. \n\n(Сначала читаем пост выше)\n\nИз-за наплыва замена была недоступна, но сейчас все стабильно. \n\nКстати, добавили одну интересную вещь. Завтра подробнее расскажем📄"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 61,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 21,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 7,
+      "emoji": "⚡"
+     },
+     {
+      "type": "emoji",
+      "count": 4,
+      "emoji": "🥰"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "👏"
+     }
+    ]
+  },
+  {
+   "id": 55,
+   "type": "message",
+   "date": "2026-03-27T16:01:13",
+   "date_unixtime": "1774602073",
+   "edited": "2026-03-27T16:01:34",
+   "edited_unixtime": "1774602094",
+   "from": "DUCK VPN | Новости",
+   "from_id": "channel1442059727",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "AnimatedSticker.tgs",
+   "file_size": 16849,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 6460,
+   "media_type": "sticker",
+   "sticker_emoji": "🌎",
+   "mime_type": "application/x-tgsticker",
+   "width": 512,
+   "height": 512,
+   "text": "",
+   "text_entities": [],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 6,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 4,
+      "emoji": "🔥"
+     }
+    ]
+  },
+  {
+   "id": 58,
+   "type": "message",
+   "date": "2026-03-31T17:56:29",
+   "date_unixtime": "1774954589",
+   "edited": "2026-03-31T17:56:54",
+   "edited_unixtime": "1774954614",
+   "from": "DUCK VPN | Новости",
+   "from_id": "channel1442059727",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "AnimatedSticker.tgs",
+   "file_size": 7106,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 3038,
+   "media_type": "sticker",
+   "sticker_emoji": "🥸",
+   "mime_type": "application/x-tgsticker",
+   "width": 512,
+   "height": 512,
+   "text": "",
+   "text_entities": [],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 10,
+      "emoji": "🔥"
+     },
+     {
+      "type": "emoji",
+      "count": 5,
+      "emoji": "👻"
+     }
+    ]
+  },
+  {
+   "id": 60,
+   "type": "message",
+   "date": "2026-04-01T19:59:35",
+   "date_unixtime": "1775048375",
+   "edited": "2026-04-01T20:00:09",
+   "edited_unixtime": "1775048409",
+   "from": "DUCK VPN | Новости",
+   "from_id": "channel1442059727",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "AnimatedSticker.tgs",
+   "file_size": 19449,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 7296,
+   "media_type": "sticker",
+   "sticker_emoji": "🔗",
+   "mime_type": "application/x-tgsticker",
+   "width": 512,
+   "height": 512,
+   "text": "",
+   "text_entities": [],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 15,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 5,
+      "emoji": "👏"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "😁"
+     }
+    ]
+  },
+  {
+   "id": 61,
+   "type": "message",
+   "date": "2026-04-01T19:59:43",
+   "date_unixtime": "1775048383",
+   "edited": "2026-04-01T20:01:05",
+   "edited_unixtime": "1775048465",
+   "from": "DUCK VPN | Новости",
+   "from_id": "channel1442059727",
+   "text": [
+    "⚡️ Некоторые наши клиенты не платят за VPN вообще.\n\nНе потому что хакеры. Просто знают одну штуку.\n\nУ нас в боте есть реферальная ссылка. Друг переходит, оплачивает VPN, вам прилетает 15 бесплатных дней. \n\nИ так с каждой его оплаты!\n\nДва-три друга и вы больше не платите. Вообще.\n\nА сейчас подумайте. \n\nТелеграм блокируют, YouTube еле дышит. Ваши друзья и так купят VPN. Вопрос, через чью ссылку.\n\nСсылку для приглашения возьмите в боте — ",
+    {
+     "type": "bold",
+     "text": "Пригласить друга"
+    },
+    "\n\nНаш бот: ",
+    {
+     "type": "text_link",
+     "text": "DUCK VPN",
+     "href": "https://t.me/DuckVPN_robot?start=c_ar6gvd01"
+    },
+    "\nПомощь: ",
+    {
+     "type": "mention",
+     "text": "@duckvpns_support"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "⚡️ Некоторые наши клиенты не платят за VPN вообще.\n\nНе потому что хакеры. Просто знают одну штуку.\n\nУ нас в боте есть реферальная ссылка. Друг переходит, оплачивает VPN, вам прилетает 15 бесплатных дней. \n\nИ так с каждой его оплаты!\n\nДва-три друга и вы больше не платите. Вообще.\n\nА сейчас подумайте. \n\nТелеграм блокируют, YouTube еле дышит. Ваши друзья и так купят VPN. Вопрос, через чью ссылку.\n\nСсылку для приглашения возьмите в боте — "
+    },
+    {
+     "type": "bold",
+     "text": "Пригласить друга"
+    },
+    {
+     "type": "plain",
+     "text": "\n\nНаш бот: "
+    },
+    {
+     "type": "text_link",
+     "text": "DUCK VPN",
+     "href": "https://t.me/DuckVPN_robot?start=c_ar6gvd01"
+    },
+    {
+     "type": "plain",
+     "text": "\nПомощь: "
+    },
+    {
+     "type": "mention",
+     "text": "@duckvpns_support"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 77,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 17,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 6,
+      "emoji": "😁"
+     },
+     {
+      "type": "emoji",
+      "count": 5,
+      "emoji": "🤔"
+     },
+     {
+      "type": "emoji",
+      "count": 5,
+      "emoji": "👻"
+     },
+     {
+      "type": "emoji",
+      "count": 4,
+      "emoji": "🔥"
+     }
+    ]
+  },
+  {
+   "id": 68,
+   "type": "message",
+   "date": "2026-04-23T17:22:49",
+   "date_unixtime": "1776939769",
+   "edited": "2026-04-24T12:57:54",
+   "edited_unixtime": "1777010274",
+   "from": "DUCK VPN | Новости",
+   "from_id": "channel1442059727",
+   "text": "Начали проводить внеплановые технические работ, они продлятся до 16:00 по МСК\n\nВо время работ могут быть проблемы с выдачей и добавлением ключей в программу для запуска ВПН \n\nСпасибо за понимание!\n\n\nUpd. Все работает в штатном режиме",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Начали проводить внеплановые технические работ, они продлятся до 16:00 по МСК\n\nВо время работ могут быть проблемы с выдачей и добавлением ключей в программу для запуска ВПН \n\nСпасибо за понимание!\n\n\nUpd. Все работает в штатном режиме"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 155,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 40,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 22,
+      "emoji": "🤯"
+     },
+     {
+      "type": "emoji",
+      "count": 14,
+      "emoji": "🔥"
+     },
+     {
+      "type": "emoji",
+      "count": 10,
+      "emoji": "🤔"
+     },
+     {
+      "type": "emoji",
+      "count": 4,
+      "emoji": "👻"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🥰"
+     }
+    ]
+  },
+  {
+   "id": 69,
+   "type": "message",
+   "date": "2026-04-29T23:06:52",
+   "date_unixtime": "1777478812",
+   "edited": "2026-04-29T23:40:38",
+   "edited_unixtime": "1777480838",
+   "from": "DUCK VPN | Новости",
+   "from_id": "channel1442059727",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "AnimatedSticker.tgs",
+   "file_size": 7106,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 3038,
+   "media_type": "sticker",
+   "sticker_emoji": "🥸",
+   "mime_type": "application/x-tgsticker",
+   "width": 512,
+   "height": 512,
+   "text": "",
+   "text_entities": [],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 30,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "👻"
+     }
+    ]
+  },
+  {
+   "id": 70,
+   "type": "message",
+   "date": "2026-04-29T23:06:52",
+   "date_unixtime": "1777478812",
+   "edited": "2026-04-29T23:20:04",
+   "edited_unixtime": "1777479604",
+   "from": "DUCK VPN | Новости",
+   "from_id": "channel1442059727",
+   "text": [
+    "⚡️ Две новости\n\n1. Больше не нужно выключать VPN, чтобы зайти на площадки, которые его блокируют. (Озон, Wb и другие)\n\nУже добавили на 80% серверов. Скоро будет везде.\n\n2. Операторы хотят ввести плату за зарубежный трафик\n\nВас это не касается. У нас все готово под это. Как только введут, мы выпустим обновление. \n\nРаботаем ",
+    {
+     "type": "custom_emoji",
+     "text": "🩷",
+     "document_id": ""
+    },
+    "\n\nНаш бот: ",
+    {
+     "type": "text_link",
+     "text": "DUCK VPN",
+     "href": "https://t.me/DuckVPN_robot?start=c_ar6gvd01"
+    },
+    "\nПомощь: ",
+    {
+     "type": "mention",
+     "text": "@duckvpns_support"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "⚡️ Две новости\n\n1. Больше не нужно выключать VPN, чтобы зайти на площадки, которые его блокируют. (Озон, Wb и другие)\n\nУже добавили на 80% серверов. Скоро будет везде.\n\n2. Операторы хотят ввести плату за зарубежный трафик\n\nВас это не касается. У нас все готово под это. Как только введут, мы выпустим обновление. \n\nРаботаем "
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🩷",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": "\n\nНаш бот: "
+    },
+    {
+     "type": "text_link",
+     "text": "DUCK VPN",
+     "href": "https://t.me/DuckVPN_robot?start=c_ar6gvd01"
+    },
+    {
+     "type": "plain",
+     "text": "\nПомощь: "
+    },
+    {
+     "type": "mention",
+     "text": "@duckvpns_support"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 435,
+      "emoji": "🔥"
+     },
+     {
+      "type": "emoji",
+      "count": 183,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 58,
+      "emoji": "👏"
+     },
+     {
+      "type": "emoji",
+      "count": 31,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 11,
+      "emoji": "🥰"
+     },
+     {
+      "type": "emoji",
+      "count": 7,
+      "emoji": "⚡"
+     },
+     {
+      "type": "emoji",
+      "count": 5,
+      "emoji": "😁"
+     },
+     {
+      "type": "emoji",
+      "count": 5,
+      "emoji": "🤯"
+     }
+    ]
+  },
+  {
+   "id": 72,
+   "type": "message",
+   "date": "2026-05-01T19:49:05",
+   "date_unixtime": "1777639745",
+   "edited": "2026-05-01T19:49:19",
+   "edited_unixtime": "1777639759",
+   "from": "DUCK VPN | Новости",
+   "from_id": "channel1442059727",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 156450,
+   "width": 1254,
+   "height": 1254,
+   "text": [
+    {
+     "type": "bold",
+     "text": "⚡️ СКИДКИ"
+    },
+    "\n\nМы почти не делаем акции. Но сегодня — делаем.\n\nТарифы на 6 месяцев и год стали в два раза дешевле, чем брать помесячно.\n\nМесяц — 190 ₽\nПолгода — ",
+    {
+     "type": "bold",
+     "text": "129 ₽/мес"
+    },
+    "\nГод — ",
+    {
+     "type": "bold",
+     "text": "99 ₽/мес"
+    },
+    "\n\n❗️Завтра цены вернутся. Без исключений.\n\nСейчас самый выгодный момент. Успевайте. \n\nНаш бот: ",
+    {
+     "type": "text_link",
+     "text": "DUCK VPN",
+     "href": "https://t.me/DuckVPN_robot?start=c_ar6gvd01"
+    },
+    "\nПомощь: ",
+    {
+     "type": "mention",
+     "text": "@duckvpns_support"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "bold",
+     "text": "⚡️ СКИДКИ"
+    },
+    {
+     "type": "plain",
+     "text": "\n\nМы почти не делаем акции. Но сегодня — делаем.\n\nТарифы на 6 месяцев и год стали в два раза дешевле, чем брать помесячно.\n\nМесяц — 190 ₽\nПолгода — "
+    },
+    {
+     "type": "bold",
+     "text": "129 ₽/мес"
+    },
+    {
+     "type": "plain",
+     "text": "\nГод — "
+    },
+    {
+     "type": "bold",
+     "text": "99 ₽/мес"
+    },
+    {
+     "type": "plain",
+     "text": "\n\n❗️Завтра цены вернутся. Без исключений.\n\nСейчас самый выгодный момент. Успевайте. \n\nНаш бот: "
+    },
+    {
+     "type": "text_link",
+     "text": "DUCK VPN",
+     "href": "https://t.me/DuckVPN_robot?start=c_ar6gvd01"
+    },
+    {
+     "type": "plain",
+     "text": "\nПомощь: "
+    },
+    {
+     "type": "mention",
+     "text": "@duckvpns_support"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 61,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 31,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 23,
+      "emoji": "🤔"
+     },
+     {
+      "type": "emoji",
+      "count": 9,
+      "emoji": "🔥"
+     },
+     {
+      "type": "emoji",
+      "count": 7,
+      "emoji": "🤯"
+     },
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "⚡"
+     },
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "🥰"
+     },
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "😁"
+     },
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "👻"
+     }
+    ]
+  },
+  {
+   "id": 73,
+   "type": "message",
+   "date": "2026-05-02T14:34:39",
+   "date_unixtime": "1777707279",
+   "edited": "2026-05-02T14:37:59",
+   "edited_unixtime": "1777707479",
+   "from": "DUCK VPN | Новости",
+   "from_id": "channel1442059727",
+   "reply_to_message_id": 72,
+   "text": [
+    {
+     "type": "bold",
+     "text": "Акция продлится до 23:59 МСК\n"
+    },
+    "\n Большинство клиентов выбирают подписку на год, потому что это очень выгодно. \n\nСпасибо за доверие",
+    {
+     "type": "custom_emoji",
+     "text": "❤️",
+     "document_id": ""
+    },
+    "\n\n",
+    {
+     "type": "text_link",
+     "text": "Приобрести по скидке",
+     "href": "https://t.me/DuckVPN_robot?start=c_ar6gvd01"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "bold",
+     "text": "Акция продлится до 23:59 МСК\n"
+    },
+    {
+     "type": "plain",
+     "text": "\n Большинство клиентов выбирают подписку на год, потому что это очень выгодно. \n\nСпасибо за доверие"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "❤️",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": "\n\n"
+    },
+    {
+     "type": "text_link",
+     "text": "Приобрести по скидке",
+     "href": "https://t.me/DuckVPN_robot?start=c_ar6gvd01"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 69,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 11,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 9,
+      "emoji": "😁"
+     },
+     {
+      "type": "emoji",
+      "count": 5,
+      "emoji": "🔥"
+     },
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "⚡"
+     }
+    ]
+  },
+  {
+   "id": 75,
+   "type": "message",
+   "date": "2026-05-06T19:42:11",
+   "date_unixtime": "1778071331",
+   "edited": "2026-05-06T19:49:40",
+   "edited_unixtime": "1778071780",
+   "from": "DUCK VPN | Новости",
+   "from_id": "channel1442059727",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "AnimatedSticker.tgs",
+   "file_size": 16849,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 6460,
+   "media_type": "sticker",
+   "sticker_emoji": "🈳",
+   "mime_type": "application/x-tgsticker",
+   "width": 512,
+   "height": 512,
+   "text": "",
+   "text_entities": [],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 24,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "⚡"
+     }
+    ]
+  },
+  {
+   "id": 77,
+   "type": "message",
+   "date": "2026-05-07T15:18:02",
+   "date_unixtime": "1778141882",
+   "edited": "2026-05-12T12:01:13",
+   "edited_unixtime": "1778562073",
+   "from": "DUCK VPN | Новости",
+   "from_id": "channel1442059727",
+   "text": [
+    "⚡️",
+    {
+     "type": "bold",
+     "text": " В крупных городах снова отключают интернет\n"
+    },
+    "\nЕсли нажали на спидометр и все серверы н/а — не паникуйте. \n\nПросто попробуйте подключиться к любому с 🏳️\n\nИз-за нагрузки приложение может не показывать доступность — но серверы работают.\n\n—————\n\nТак же, если у ваших друзей нет рабочего VPN, сейчас самый нужный момент поделиться ссылкой и получить дни. \n\nРеферальная ссылка в боте: \n",
+    {
+     "type": "text_link",
+     "text": "Пригласить друга",
+     "href": "https://t.me/DuckVPN_robot?start=c_ar6gvd01"
+    },
+    "\n\nСпасибо, что вы с нами",
+    {
+     "type": "custom_emoji",
+     "text": "🩷",
+     "document_id": ""
+    },
+    "\n\nНаш бот: ",
+    {
+     "type": "text_link",
+     "text": "DUCK VPN",
+     "href": "https://t.me/DuckVPN_robot?start=c_ar6gvd01"
+    },
+    "\nПомощь: ",
+    {
+     "type": "mention",
+     "text": "@duckvpns_support"
+    },
+    "​​​​​​​​​​​​​​​​"
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "⚡️"
+    },
+    {
+     "type": "bold",
+     "text": " В крупных городах снова отключают интернет\n"
+    },
+    {
+     "type": "plain",
+     "text": "\nЕсли нажали на спидометр и все серверы н/а — не паникуйте. \n\nПросто попробуйте подключиться к любому с 🏳️\n\nИз-за нагрузки приложение может не показывать доступность — но серверы работают.\n\n—————\n\nТак же, если у ваших друзей нет рабочего VPN, сейчас самый нужный момент поделиться ссылкой и получить дни. \n\nРеферальная ссылка в боте: \n"
+    },
+    {
+     "type": "text_link",
+     "text": "Пригласить друга",
+     "href": "https://t.me/DuckVPN_robot?start=c_ar6gvd01"
+    },
+    {
+     "type": "plain",
+     "text": "\n\nСпасибо, что вы с нами"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🩷",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": "\n\nНаш бот: "
+    },
+    {
+     "type": "text_link",
+     "text": "DUCK VPN",
+     "href": "https://t.me/DuckVPN_robot?start=c_ar6gvd01"
+    },
+    {
+     "type": "plain",
+     "text": "\nПомощь: "
+    },
+    {
+     "type": "mention",
+     "text": "@duckvpns_support"
+    },
+    {
+     "type": "plain",
+     "text": "​​​​​​​​​​​​​​​​"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 116,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 84,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 31,
+      "emoji": "🔥"
+     },
+     {
+      "type": "emoji",
+      "count": 4,
+      "emoji": "👻"
+     },
+     {
+      "type": "emoji",
+      "count": 3,
+      "emoji": "🤯"
+     },
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "⚡"
+     },
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "👏"
+     }
+    ]
+  },
+  {
+   "id": 78,
+   "type": "message",
+   "date": "2026-05-21T16:03:13",
+   "date_unixtime": "1779354193",
+   "edited": "2026-05-21T16:03:32",
+   "edited_unixtime": "1779354212",
+   "from": "DUCK VPN | Новости",
+   "from_id": "channel1442059727",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "IMG_0969.MOV",
+   "file_size": 3674006,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 9933,
+   "media_type": "video_file",
+   "mime_type": "video/mp4",
+   "duration_seconds": 14,
+   "width": 576,
+   "height": 1248,
+   "text": "",
+   "text_entities": [],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 96,
+      "emoji": "🔥"
+     },
+     {
+      "type": "emoji",
+      "count": 39,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 32,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 4,
+      "emoji": "😁"
+     }
+    ]
+  },
+  {
+   "id": 79,
+   "type": "message",
+   "date": "2026-05-21T16:03:13",
+   "date_unixtime": "1779354193",
+   "from": "DUCK VPN | Новости",
+   "from_id": "channel1442059727",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "IMG_0971.MOV",
+   "file_size": 2187713,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 10402,
+   "media_type": "video_file",
+   "mime_type": "video/mp4",
+   "duration_seconds": 8,
+   "width": 576,
+   "height": 1248,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 80,
+   "type": "message",
+   "date": "2026-05-21T16:03:21",
+   "date_unixtime": "1779354201",
+   "edited": "2026-07-09T12:55:37",
+   "edited_unixtime": "1783576537",
+   "from": "DUCK VPN | Новости",
+   "from_id": "channel1442059727",
+   "text": [
+    "⚡️ ",
+    {
+     "type": "bold",
+     "text": "Небольшое обновление — два видео выше\n"
+    },
+    "\n1. Заметили, что вместо пинга появились зелёные значки? Можно вернуть обратно — занимает 2 секунды. Смотрите первое видео. \n\nМеньше пинг = быстрее грузит. \n\n2. Теперь при открытии приложения сразу запускается автопинг. \n\nНе нужно ждать пока весь список прогрузится — просто нажмите большую кнопку, тест остановится, и выбирайте лучший сервер.\n\nНаш бот: ",
+    {
+     "type": "text_link",
+     "text": "DUCK VPN",
+     "href": "https://t.me/DuckVPN_robot?start=c_ar6gvd01"
+    },
+    "\nПомощь: ",
+    {
+     "type": "mention",
+     "text": "@duckvpns_support"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "⚡️ "
+    },
+    {
+     "type": "bold",
+     "text": "Небольшое обновление — два видео выше\n"
+    },
+    {
+     "type": "plain",
+     "text": "\n1. Заметили, что вместо пинга появились зелёные значки? Можно вернуть обратно — занимает 2 секунды. Смотрите первое видео. \n\nМеньше пинг = быстрее грузит. \n\n2. Теперь при открытии приложения сразу запускается автопинг. \n\nНе нужно ждать пока весь список прогрузится — просто нажмите большую кнопку, тест остановится, и выбирайте лучший сервер.\n\nНаш бот: "
+    },
+    {
+     "type": "text_link",
+     "text": "DUCK VPN",
+     "href": "https://t.me/DuckVPN_robot?start=c_ar6gvd01"
+    },
+    {
+     "type": "plain",
+     "text": "\nПомощь: "
+    },
+    {
+     "type": "mention",
+     "text": "@duckvpns_support"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 174,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 60,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 31,
+      "emoji": "🔥"
+     },
+     {
+      "type": "emoji",
+      "count": 13,
+      "emoji": "⚡"
+     },
+     {
+      "type": "emoji",
+      "count": 9,
+      "emoji": "👻"
+     },
+     {
+      "type": "emoji",
+      "count": 5,
+      "emoji": "👏"
+     },
+     {
+      "type": "emoji",
+      "count": 4,
+      "emoji": "🤔"
+     },
+     {
+      "type": "emoji",
+      "count": 3,
+      "emoji": "🤯"
+     }
+    ]
+  },
+  {
+   "id": 84,
+   "type": "message",
+   "date": "2026-07-09T12:40:16",
+   "date_unixtime": "1783575616",
+   "edited": "2026-07-09T12:40:23",
+   "edited_unixtime": "1783575623",
+   "from": "DUCK VPN | Новости",
+   "from_id": "channel1442059727",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "AnimatedSticker.tgs",
+   "file_size": 10591,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 1848,
+   "media_type": "sticker",
+   "sticker_emoji": "💪",
+   "mime_type": "application/x-tgsticker",
+   "width": 512,
+   "height": 512,
+   "text": "",
+   "text_entities": [],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 68,
+      "emoji": "🤯"
+     },
+     {
+      "type": "emoji",
+      "count": 26,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 14,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 6,
+      "emoji": "😁"
+     },
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "👻"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🥰"
+     }
+    ]
+  },
+  {
+   "id": 87,
+   "type": "message",
+   "date": "2026-07-13T15:51:52",
+   "date_unixtime": "1783932712",
+   "edited": "2026-07-13T15:51:54",
+   "edited_unixtime": "1783932714",
+   "from": "DUCK VPN | Новости",
+   "from_id": "channel1442059727",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 168692,
+   "width": 1536,
+   "height": 1024,
+   "text": [
+    {
+     "type": "bold",
+     "text": "Важное обновление!"
+    },
+    "\n\nСегодня мы обновили нашу систему маршрутизации трафика.\n\nТеперь вы можете пользоваться VPN и при этом без проблем открывать российские сайты и сервисы. Они больше не будут определять подключение как иностранное.\n\nУже поддерживается ",
+    {
+     "type": "bold",
+     "text": "более 380 российских сайтов и сервисов"
+    },
+    ", включая Wildberries, Ozon и многие другие.\n\nМы продолжаем ежедневно улучшать систему, добавляя новые сайты и повышая стабильность работы.\n\nЭто только начало. Впереди еще больше обновлений и улучшений.\n\nЕсли все равно не пропускает, нажмите ",
+    {
+     "type": "custom_emoji",
+     "text": "🔄",
+     "document_id": ""
+    },
+    " в приложении и попробуйте снова.\n\nНаш Бот:",
+    {
+     "type": "text_link",
+     "text": " DUCK VPN",
+     "href": "http://t.me/DuckVPN_robot"
+    },
+    " \nПомощь: ",
+    {
+     "type": "mention",
+     "text": "@duckvpns_support"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "bold",
+     "text": "Важное обновление!"
+    },
+    {
+     "type": "plain",
+     "text": "\n\nСегодня мы обновили нашу систему маршрутизации трафика.\n\nТеперь вы можете пользоваться VPN и при этом без проблем открывать российские сайты и сервисы. Они больше не будут определять подключение как иностранное.\n\nУже поддерживается "
+    },
+    {
+     "type": "bold",
+     "text": "более 380 российских сайтов и сервисов"
+    },
+    {
+     "type": "plain",
+     "text": ", включая Wildberries, Ozon и многие другие.\n\nМы продолжаем ежедневно улучшать систему, добавляя новые сайты и повышая стабильность работы.\n\nЭто только начало. Впереди еще больше обновлений и улучшений.\n\nЕсли все равно не пропускает, нажмите "
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🔄",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " в приложении и попробуйте снова.\n\nНаш Бот:"
+    },
+    {
+     "type": "text_link",
+     "text": " DUCK VPN",
+     "href": "http://t.me/DuckVPN_robot"
+    },
+    {
+     "type": "plain",
+     "text": " \nПомощь: "
+    },
+    {
+     "type": "mention",
+     "text": "@duckvpns_support"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 626,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 202,
+      "emoji": "🔥"
+     },
+     {
+      "type": "emoji",
+      "count": 142,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 30,
+      "emoji": "🤯"
+     },
+     {
+      "type": "emoji",
+      "count": 24,
+      "emoji": "🥰"
+     },
+     {
+      "type": "emoji",
+      "count": 9,
+      "emoji": "⚡"
+     },
+     {
+      "type": "emoji",
+      "count": 7,
+      "emoji": "👻"
+     },
+     {
+      "type": "emoji",
+      "count": 6,
+      "emoji": "👏"
+     }
+    ]
+  },
+  {
+   "id": 88,
+   "type": "message",
+   "date": "2026-07-30T13:53:07",
+   "date_unixtime": "1785394387",
+   "edited": "2026-07-30T13:53:41",
+   "edited_unixtime": "1785394421",
+   "from": "DUCK VPN | Новости",
+   "from_id": "channel1442059727",
+   "text": [
+    {
+     "type": "bold",
+     "text": "Добавили +300 серверов для стабильности сервиса."
+    },
+    "\n\nВ случае возникновения трудностей с подключением или функциональностью сервиса, пожалуйста, свяжитесь со службой поддержки по адресу: ",
+    {
+     "type": "text_link",
+     "text": "@duckvpns_support",
+     "href": "https://t.me/duckvpns_support"
+    },
+    ".\n\nНаша команда работает круглосуточно, чтобы обеспечить максимально комфортное взаимодействие с клиентами.\n\nПродолжаем."
+   ],
+   "text_entities": [
+    {
+     "type": "bold",
+     "text": "Добавили +300 серверов для стабильности сервиса."
+    },
+    {
+     "type": "plain",
+     "text": "\n\nВ случае возникновения трудностей с подключением или функциональностью сервиса, пожалуйста, свяжитесь со службой поддержки по адресу: "
+    },
+    {
+     "type": "text_link",
+     "text": "@duckvpns_support",
+     "href": "https://t.me/duckvpns_support"
+    },
+    {
+     "type": "plain",
+     "text": ".\n\nНаша команда работает круглосуточно, чтобы обеспечить максимально комфортное взаимодействие с клиентами.\n\nПродолжаем."
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 255,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 96,
+      "emoji": "🔥"
+     },
+     {
+      "type": "emoji",
+      "count": 74,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 16,
+      "emoji": "⚡"
+     },
+     {
+      "type": "emoji",
+      "count": 15,
+      "emoji": "🥰"
+     },
+     {
+      "type": "emoji",
+      "count": 12,
+      "emoji": "🤔"
+     },
+     {
+      "type": "emoji",
+      "count": 12,
+      "emoji": "👻"
+     }
+    ]
+  },
+  {
+   "id": 89,
+   "type": "message",
+   "date": "2026-08-05T02:47:16",
+   "date_unixtime": "1785872836",
+   "edited": "2026-08-05T18:58:42",
+   "edited_unixtime": "1785931122",
+   "from": "DUCK VPN | Новости",
+   "from_id": "channel1442059727",
+   "text": [
+    {
+     "type": "bold",
+     "text": "⚡️В текущий момент индустрия сталкивается с блокировками VPN. "
+    },
+    "\n\nНаши сервера функционируют в штатном режиме, обеспечивая стабильность и высокое качество сервиса для каждого нашего пользователя\n\nПриглашайте и делитесь своей реферальной ссылкой с друзьями и получайте бесплатные дни. \n\nПродолжаем улучшать нашу систему. \n\nСам бот  ",
+    {
+     "type": "text_link",
+     "text": "DUCK VPN",
+     "href": "http://t.me/DuckVPN_robot"
+    },
+    "\nРешение проблем: ",
+    {
+     "type": "mention",
+     "text": "@duckvpns_support"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "bold",
+     "text": "⚡️В текущий момент индустрия сталкивается с блокировками VPN. "
+    },
+    {
+     "type": "plain",
+     "text": "\n\nНаши сервера функционируют в штатном режиме, обеспечивая стабильность и высокое качество сервиса для каждого нашего пользователя\n\nПриглашайте и делитесь своей реферальной ссылкой с друзьями и получайте бесплатные дни. \n\nПродолжаем улучшать нашу систему. \n\nСам бот  "
+    },
+    {
+     "type": "text_link",
+     "text": "DUCK VPN",
+     "href": "http://t.me/DuckVPN_robot"
+    },
+    {
+     "type": "plain",
+     "text": "\nРешение проблем: "
+    },
+    {
+     "type": "mention",
+     "text": "@duckvpns_support"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 463,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 151,
+      "emoji": "🔥"
+     },
+     {
+      "type": "emoji",
+      "count": 56,
+      "emoji": "🥰"
+     },
+     {
+      "type": "emoji",
+      "count": 40,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 28,
+      "emoji": "🤔"
+     },
+     {
+      "type": "emoji",
+      "count": 18,
+      "emoji": "⚡"
+     },
+     {
+      "type": "emoji",
+      "count": 15,
+      "emoji": "🤯"
+     },
+     {
+      "type": "emoji",
+      "count": 15,
+      "emoji": "👻"
+     },
+     {
+      "type": "emoji",
+      "count": 10,
+      "emoji": "👏"
+     },
+     {
+      "type": "emoji",
+      "count": 10,
+      "emoji": "😁"
+     }
+    ]
+  },
+  {
+   "id": 90,
+   "type": "message",
+   "date": "2026-08-21T21:28:01",
+   "date_unixtime": "1787322481",
+   "edited": "2026-08-21T21:28:04",
+   "edited_unixtime": "1787322484",
+   "from": "DUCK VPN | Новости",
+   "from_id": "channel1442059727",
+   "text": [
+    "⚡️ Некоторые наши клиенты не платят за VPN вообще.\n\nНе потому что хакеры. Просто знают одну вещь.\n\nУ нас в боте есть реферальная ссылка. Друг переходит, оплачивает VPN, вы получаете 15 бесплатных дней. \n\nИ так с каждой его оплаты!\n\nДва-три друга и вы больше не платите. Вообще.\n\nА сейчас подумайте. \n\n Ваши друзья и так купят VPN. Вопрос, через чью ссылку.\n\nСсылку для приглашения возьмите в боте — ",
+    {
+     "type": "bold",
+     "text": "Пригласить друга"
+    },
+    "\n\n",
+    {
+     "type": "blockquote",
+     "text": "Сейчас у многих VPN сервисов наблюдаются проблемы. Время не упускать возможность.",
+     "collapsed": false
+    },
+    "\n\nНаш бот: ",
+    {
+     "type": "text_link",
+     "text": "DUCK VPN",
+     "href": "http://t.me/DuckVPN_robot"
+    },
+    "\nПомощь: ",
+    {
+     "type": "mention",
+     "text": "@duckvpns_support"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "⚡️ Некоторые наши клиенты не платят за VPN вообще.\n\nНе потому что хакеры. Просто знают одну вещь.\n\nУ нас в боте есть реферальная ссылка. Друг переходит, оплачивает VPN, вы получаете 15 бесплатных дней. \n\nИ так с каждой его оплаты!\n\nДва-три друга и вы больше не платите. Вообще.\n\nА сейчас подумайте. \n\n Ваши друзья и так купят VPN. Вопрос, через чью ссылку.\n\nСсылку для приглашения возьмите в боте — "
+    },
+    {
+     "type": "bold",
+     "text": "Пригласить друга"
+    },
+    {
+     "type": "plain",
+     "text": "\n\n"
+    },
+    {
+     "type": "blockquote",
+     "text": "Сейчас у многих VPN сервисов наблюдаются проблемы. Время не упускать возможность.",
+     "collapsed": false
+    },
+    {
+     "type": "plain",
+     "text": "\n\nНаш бот: "
+    },
+    {
+     "type": "text_link",
+     "text": "DUCK VPN",
+     "href": "http://t.me/DuckVPN_robot"
+    },
+    {
+     "type": "plain",
+     "text": "\nПомощь: "
+    },
+    {
+     "type": "mention",
+     "text": "@duckvpns_support"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 534,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 166,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 33,
+      "emoji": "🔥"
+     },
+     {
+      "type": "emoji",
+      "count": 32,
+      "emoji": "🥰"
+     },
+     {
+      "type": "emoji",
+      "count": 30,
+      "emoji": "🤯"
+     },
+     {
+      "type": "emoji",
+      "count": 24,
+      "emoji": "🤔"
+     },
+     {
+      "type": "emoji",
+      "count": 19,
+      "emoji": "👻"
+     },
+     {
+      "type": "emoji",
+      "count": 13,
+      "emoji": "👏"
+     },
+     {
+      "type": "emoji",
+      "count": 11,
+      "emoji": "😁"
+     }
+    ]
+  },
+  {
+   "id": 91,
+   "type": "message",
+   "date": "2026-09-14T19:10:42",
+   "date_unixtime": "1789387842",
+   "edited": "2026-10-15T01:06:33",
+   "edited_unixtime": "1792001193",
+   "from": "DUCK VPN | Новости",
+   "from_id": "channel1442059727",
+   "text": [
+    "Работаем ",
+    {
+     "type": "custom_emoji",
+     "text": "👋",
+     "document_id": ""
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Работаем "
+    },
+    {
+     "type": "custom_emoji",
+     "text": "👋",
+     "document_id": ""
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 896,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 380,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 81,
+      "emoji": "🤔"
+     },
+     {
+      "type": "emoji",
+      "count": 66,
+      "emoji": "⚡"
+     },
+     {
+      "type": "emoji",
+      "count": 60,
+      "emoji": "🤯"
+     },
+     {
+      "type": "emoji",
+      "count": 54,
+      "emoji": "🔥"
+     },
+     {
+      "type": "emoji",
+      "count": 28,
+      "emoji": "👻"
+     },
+     {
+      "type": "emoji",
+      "count": 20,
+      "emoji": "👏"
+     },
+     {
+      "type": "emoji",
+      "count": 18,
+      "emoji": "😁"
+     },
+     {
+      "type": "emoji",
+      "count": 15,
+      "emoji": "🥰"
+     }
+    ]
+  },
+  {
+   "id": 92,
+   "type": "message",
+   "date": "2026-10-15T01:04:53",
+   "date_unixtime": "1792001093",
+   "edited": "2026-10-15T01:04:58",
+   "edited_unixtime": "1792001098",
+   "from": "DUCK VPN | Новости",
+   "from_id": "channel1442059727",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "AnimatedSticker.tgs",
+   "file_size": 10999,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 6386,
+   "media_type": "sticker",
+   "sticker_emoji": "🤤",
+   "mime_type": "application/x-tgsticker",
+   "width": 512,
+   "height": 512,
+   "text": "",
+   "text_entities": [],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 690,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 314,
+      "emoji": "🤔"
+     },
+     {
+      "type": "emoji",
+      "count": 166,
+      "emoji": "😁"
+     },
+     {
+      "type": "emoji",
+      "count": 40,
+      "emoji": "🤯"
+     },
+     {
+      "type": "emoji",
+      "count": 38,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 37,
+      "emoji": "⚡"
+     },
+     {
+      "type": "emoji",
+      "count": 27,
+      "emoji": "👻"
+     },
+     {
+      "type": "emoji",
+      "count": 25,
+      "emoji": "🔥"
+     },
+     {
+      "type": "emoji",
+      "count": 22,
+      "emoji": "🥰"
+     },
+     {
+      "type": "emoji",
+      "count": 21,
+      "emoji": "👏"
+     }
+    ]
+  },
+  {
+   "id": 93,
+   "type": "message",
+   "date": "2026-10-27T19:30:09",
+   "date_unixtime": "1793104209",
+   "edited": "2026-10-27T19:30:21",
+   "edited_unixtime": "1793104221",
+   "from": "DUCK VPN | Новости",
+   "from_id": "channel1442059727",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "sticker.webp",
+   "file_size": 25302,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 13860,
+   "media_type": "sticker",
+   "sticker_emoji": "🤗",
+   "mime_type": "image/webp",
+   "width": 512,
+   "height": 512,
+   "text": "",
+   "text_entities": [],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 162,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 31,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 19,
+      "emoji": "🔥"
+     },
+     {
+      "type": "emoji",
+      "count": 4,
+      "emoji": "🤯"
+     },
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "🤔"
+     },
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "👻"
+     }
+    ]
+  },
+  {
+   "id": 94,
+   "type": "message",
+   "date": "2026-10-27T19:30:09",
+   "date_unixtime": "1793104209",
+   "edited": "2026-10-27T19:30:13",
+   "edited_unixtime": "1793104213",
+   "from": "DUCK VPN | Новости",
+   "from_id": "channel1442059727",
+   "text": [
+    {
+     "type": "bold",
+     "text": "Добавили +400 серверов"
+    },
+    "\n\nНа рынке участились блокировки. А мы продолжаем улучшать архитектуру сервиса. \n\nСпасибо, что вы нами",
+    {
+     "type": "custom_emoji",
+     "text": "💛",
+     "document_id": ""
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "bold",
+     "text": "Добавили +400 серверов"
+    },
+    {
+     "type": "plain",
+     "text": "\n\nНа рынке участились блокировки. А мы продолжаем улучшать архитектуру сервиса. \n\nСпасибо, что вы нами"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "💛",
+     "document_id": ""
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 664,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 200,
+      "emoji": "🔥"
+     },
+     {
+      "type": "emoji",
+      "count": 70,
+      "emoji": "👏"
+     },
+     {
+      "type": "emoji",
+      "count": 53,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 15,
+      "emoji": "🤔"
+     },
+     {
+      "type": "emoji",
+      "count": 6,
+      "emoji": "👻"
+     },
+     {
+      "type": "emoji",
+      "count": 5,
+      "emoji": "🥰"
+     }
+    ]
+  },
+  {
+   "id": 95,
+   "type": "message",
+   "date": "2026-10-27T19:57:04",
+   "date_unixtime": "1793105824",
+   "edited": "2026-10-27T19:58:09",
+   "edited_unixtime": "1793105889",
+   "from": "DUCK VPN | Новости",
+   "from_id": "channel1442059727",
+   "text": [
+    "⚡️ Новость #2 Наше приложение на iOS\n\nСегодня Incy удалили из App Store. Новым пользователям iPhone скачать его уже не получится.\n\nПоэтому выпустили своё приложение — Duck Connect:\n\n👉 ",
+    {
+     "type": "link",
+     "text": "https://apps.apple.com/ru/app/duck-connect/id6790362049"
+    },
+    "\n\n",
+    {
+     "type": "custom_emoji",
+     "text": "❗️",
+     "document_id": ""
+    },
+    "Если у вас уже стоит Happ или Incy, ничего делать не нужно. VPN работает как раньше.\n\nПосле настройки рекомендуем привязать профиль к Telegram в настройках приложения. \n\nТак вы не потеряете доступ, даже если смените телефон.\n\nЕсли у друзей на iPhone пропал VPN, скиньте им эту ссылку ",
+    {
+     "type": "custom_emoji",
+     "text": "🩷",
+     "document_id": ""
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "⚡️ Новость #2 Наше приложение на iOS\n\nСегодня Incy удалили из App Store. Новым пользователям iPhone скачать его уже не получится.\n\nПоэтому выпустили своё приложение — Duck Connect:\n\n👉 "
+    },
+    {
+     "type": "link",
+     "text": "https://apps.apple.com/ru/app/duck-connect/id6790362049"
+    },
+    {
+     "type": "plain",
+     "text": "\n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "❗️",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": "Если у вас уже стоит Happ или Incy, ничего делать не нужно. VPN работает как раньше.\n\nПосле настройки рекомендуем привязать профиль к Telegram в настройках приложения. \n\nТак вы не потеряете доступ, даже если смените телефон.\n\nЕсли у друзей на iPhone пропал VPN, скиньте им эту ссылку "
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🩷",
+     "document_id": ""
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 272,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 65,
+      "emoji": "🔥"
+     },
+     {
+      "type": "emoji",
+      "count": 35,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 23,
+      "emoji": "🤯"
+     },
+     {
+      "type": "emoji",
+      "count": 10,
+      "emoji": "🥰"
+     },
+     {
+      "type": "emoji",
+      "count": 3,
+      "emoji": "🤔"
+     },
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "⚡"
+     },
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "👻"
+     }
+    ]
+  },
+  {
+   "id": 96,
+   "type": "message",
+   "date": "2026-10-29T20:30:24",
+   "date_unixtime": "1793280624",
+   "edited": "2026-10-29T20:30:26",
+   "edited_unixtime": "1793280626",
+   "from": "DUCK VPN | Новости",
+   "from_id": "channel1442059727",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "AnimatedSticker.tgs",
+   "file_size": 11260,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 6692,
+   "media_type": "sticker",
+   "sticker_emoji": "😴",
+   "mime_type": "application/x-tgsticker",
+   "width": 512,
+   "height": 512,
+   "text": "",
+   "text_entities": [],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 130,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 45,
+      "emoji": "🤯"
+     },
+     {
+      "type": "emoji",
+      "count": 40,
+      "emoji": "👻"
+     },
+     {
+      "type": "emoji",
+      "count": 19,
+      "emoji": "🤔"
+     },
+     {
+      "type": "emoji",
+      "count": 12,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 8,
+      "emoji": "⚡"
+     },
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "😁"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "👏"
+     }
+    ]
+  },
+  {
+   "id": 97,
+   "type": "message",
+   "date": "2026-10-29T21:02:19",
+   "date_unixtime": "1793282539",
+   "edited": "2026-10-29T21:44:28",
+   "edited_unixtime": "1793285068",
+   "from": "DUCK VPN | Новости",
+   "from_id": "channel1442059727",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 301750,
+   "width": 1254,
+   "height": 1254,
+   "text": [
+    "🎃 ",
+    {
+     "type": "bold",
+     "text": "Большая распродажа DUCK VPN"
+    },
+    "\n\nТакое бывает раз в год — и только сейчас.\n\n🤑 ",
+    {
+     "type": "bold",
+     "text": "Тарифы вдвое дешевле помесячной оплаты:"
+    },
+    "\n\n• Год — 130 ₽/мес ",
+    {
+     "type": "italic",
+     "text": "(−50%)"
+    },
+    "\n\n• Полгода — 166 ₽/мес",
+    {
+     "type": "italic",
+     "text": " (-40%)"
+    },
+    "\n\nВместо 249 ₽/мес. \n\nVPN вам будет нужен и через год. Вопрос только — сколько вы за него заплатите.\n\n",
+    {
+     "type": "bold",
+     "text": "❗️Но это еще не всё!"
+    },
+    "\n\n Каждая подписка на полгода или год — это еще и билет в розыгрыше:\n\n👑 iPhone Duo · \n🕷 iPhone 18 Pro \n🎃 Apple Watch S12 · \n🦇 AirPods Pro 3 ·\n👻 AirPods 5 + \n",
+    {
+     "type": "custom_emoji",
+     "text": "💪",
+     "document_id": ""
+    },
+    " 50 годовых подписок\n\nКак получить билет:\n\nГод — 12 🎟 \nПолгода — 6🎟\n1 месяц — 1🎟️\n\n",
+    {
+     "type": "text_link",
+     "text": "Приобрести/продлить",
+     "href": "http://t.me/DuckVPN_robot"
+    },
+    "\n\n⏰ Только до 1 ноября, 19:59 МСК — успейте зафиксировать цену и забрать билеты.\n\nНаш бот: ",
+    {
+     "type": "text_link",
+     "text": "DUCK VPN",
+     "href": "http://t.me/DuckVPN_robot"
+    },
+    "\nПомощь: ",
+    {
+     "type": "mention",
+     "text": "@duckvpns_support"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "🎃 "
+    },
+    {
+     "type": "bold",
+     "text": "Большая распродажа DUCK VPN"
+    },
+    {
+     "type": "plain",
+     "text": "\n\nТакое бывает раз в год — и только сейчас.\n\n🤑 "
+    },
+    {
+     "type": "bold",
+     "text": "Тарифы вдвое дешевле помесячной оплаты:"
+    },
+    {
+     "type": "plain",
+     "text": "\n\n• Год — 130 ₽/мес "
+    },
+    {
+     "type": "italic",
+     "text": "(−50%)"
+    },
+    {
+     "type": "plain",
+     "text": "\n\n• Полгода — 166 ₽/мес"
+    },
+    {
+     "type": "italic",
+     "text": " (-40%)"
+    },
+    {
+     "type": "plain",
+     "text": "\n\nВместо 249 ₽/мес. \n\nVPN вам будет нужен и через год. Вопрос только — сколько вы за него заплатите.\n\n"
+    },
+    {
+     "type": "bold",
+     "text": "❗️Но это еще не всё!"
+    },
+    {
+     "type": "plain",
+     "text": "\n\n Каждая подписка на полгода или год — это еще и билет в розыгрыше:\n\n👑 iPhone Duo · \n🕷 iPhone 18 Pro \n🎃 Apple Watch S12 · \n🦇 AirPods Pro 3 ·\n👻 AirPods 5 + \n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "💪",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " 50 годовых подписок\n\nКак получить билет:\n\nГод — 12 🎟 \nПолгода — 6🎟\n1 месяц — 1🎟️\n\n"
+    },
+    {
+     "type": "text_link",
+     "text": "Приобрести/продлить",
+     "href": "http://t.me/DuckVPN_robot"
+    },
+    {
+     "type": "plain",
+     "text": "\n\n⏰ Только до 1 ноября, 19:59 МСК — успейте зафиксировать цену и забрать билеты.\n\nНаш бот: "
+    },
+    {
+     "type": "text_link",
+     "text": "DUCK VPN",
+     "href": "http://t.me/DuckVPN_robot"
+    },
+    {
+     "type": "plain",
+     "text": "\nПомощь: "
+    },
+    {
+     "type": "mention",
+     "text": "@duckvpns_support"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 270,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 70,
+      "emoji": "🤔"
+     },
+     {
+      "type": "emoji",
+      "count": 38,
+      "emoji": "🔥"
+     },
+     {
+      "type": "emoji",
+      "count": 28,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 12,
+      "emoji": "👻"
+     },
+     {
+      "type": "emoji",
+      "count": 11,
+      "emoji": "😁"
+     },
+     {
+      "type": "emoji",
+      "count": 7,
+      "emoji": "🤯"
+     },
+     {
+      "type": "emoji",
+      "count": 5,
+      "emoji": "⚡"
+     },
+     {
+      "type": "emoji",
+      "count": 4,
+      "emoji": "👏"
+     }
+    ]
+  },
+  {
+   "id": 98,
+   "type": "message",
+   "date": "2026-11-01T21:07:45",
+   "date_unixtime": "1793542065",
+   "edited": "2026-11-01T21:08:39",
+   "edited_unixtime": "1793542119",
+   "from": "DUCK VPN | Новости",
+   "from_id": "channel1442059727",
+   "text": [
+    {
+     "type": "custom_emoji",
+     "text": "⏰",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "bold",
+     "text": "Распродажа закончится через 3 часа — в 19:59 МСК"
+    },
+    "\n\nПоследний шанс взять год или полгода по лучшей цене. Каждый месяц подписки — ещё и билеты в розыгрыш iPhone и других призов. \n\n",
+    {
+     "type": "custom_emoji",
+     "text": "🎃",
+     "document_id": ""
+    },
+    " Победителей объявим сегодня в 20:30 МСК\n\n",
+    {
+     "type": "custom_emoji",
+     "text": "📌",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "text_link",
+     "text": "Правила розыгрыша",
+     "href": "https://telegra.ph/Pravila-Hehllouin-rozygrysha-11-01"
+    },
+    "\n\nНаш бот: ",
+    {
+     "type": "text_link",
+     "text": "DUCK VPN",
+     "href": "http://t.me/DuckVPN_robot"
+    },
+    "\nПомощь: ",
+    {
+     "type": "mention",
+     "text": "@duckvpns_support"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "custom_emoji",
+     "text": "⏰",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "bold",
+     "text": "Распродажа закончится через 3 часа — в 19:59 МСК"
+    },
+    {
+     "type": "plain",
+     "text": "\n\nПоследний шанс взять год или полгода по лучшей цене. Каждый месяц подписки — ещё и билеты в розыгрыш iPhone и других призов. \n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🎃",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " Победителей объявим сегодня в 20:30 МСК\n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "📌",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Правила розыгрыша",
+     "href": "https://telegra.ph/Pravila-Hehllouin-rozygrysha-11-01"
+    },
+    {
+     "type": "plain",
+     "text": "\n\nНаш бот: "
+    },
+    {
+     "type": "text_link",
+     "text": "DUCK VPN",
+     "href": "http://t.me/DuckVPN_robot"
+    },
+    {
+     "type": "plain",
+     "text": "\nПомощь: "
+    },
+    {
+     "type": "mention",
+     "text": "@duckvpns_support"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 88,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 53,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 7,
+      "emoji": "⚡"
+     },
+     {
+      "type": "emoji",
+      "count": 5,
+      "emoji": "🤯"
+     },
+     {
+      "type": "emoji",
+      "count": 3,
+      "emoji": "🔥"
+     },
+     {
+      "type": "emoji",
+      "count": 3,
+      "emoji": "👻"
+     },
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "🥰"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🤔"
+     }
+    ]
+  },
+  {
+   "id": 99,
+   "type": "message",
+   "date": "2026-11-02T00:30:46",
+   "date_unixtime": "1793554246",
+   "edited": "2026-11-02T00:30:58",
+   "edited_unixtime": "1793554258",
+   "from": "DUCK VPN | Новости",
+   "from_id": "channel1442059727",
+   "forwarded_from": "DUCK VPN",
+   "text": [
+    {
+     "type": "custom_emoji",
+     "text": "🏆",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "bold",
+     "text": "Итоги Хэллоуин-розыгрыша"
+    },
+    "\n\nПобедителей выбрал независимый сервис ",
+    {
+     "type": "link",
+     "text": "randomdraws.com"
+    },
+    " — не мы.\n\n",
+    {
+     "type": "custom_emoji",
+     "text": "🎁",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "bold",
+     "text": "Техника"
+    },
+    "\n👑 iPhone Duo — мона*** · ",
+    {
+     "type": "code",
+     "text": "WRAW-WHQA-37H7"
+    },
+    "\n🕷 iPhone 18 Pro — Eliz*** · ",
+    {
+     "type": "code",
+     "text": "WRM2-BKPJ-SMSZ"
+    },
+    "\n🎃 Apple Watch S12 — Мар*** Г. · ",
+    {
+     "type": "code",
+     "text": "HF4P-2BIT-24YN"
+    },
+    "\n🦇 AirPods Pro 3 — VIK *** · ",
+    {
+     "type": "code",
+     "text": "D2YF-RE2J-B44A"
+    },
+    "\n👻 AirPods 5 — Оле*** · ",
+    {
+     "type": "code",
+     "text": "2CL3-MN5N-PBA5"
+    },
+    "\n\n",
+    {
+     "type": "custom_emoji",
+     "text": "📅",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "bold",
+     "text": "Годовая подписка — 50 победителей"
+    },
+    "\n",
+    {
+     "type": "blockquote",
+     "text": "Сер*** · XQD5-BSTJ-PIJ7\nHm*** · PRB7-KSBS-2KE6\nᅠs*** · 3HLP-3UTN-RGEE\nテレ*** ブ. · HATU-7UPL-ORLG\ntoxi*** · 3XJJ-QXFY-BYZC\nВеро*** Х. · TZNK-6JWR-UNJE\nPro*** M. · ZVK7-F6JJ-UQNI\nGal*** · EJGI-VEVD-E6BE\nЕвге*** · ZL4B-OVIA-FA3R\nсане*** · KOTK-CJDG-XBYG\nАли *** Д. · K7OO-BYWD-YFUB\nИри*** Ш. · LTGC-X2DX-MEDW\nИго*** И. · T4QO-4XKH-YW2A\nDOC *** · JTYQ-RBYH-YXR5\nFI*** · 6UFC-W44R-NBKQ\nХьюг*** · KYM7-4TQG-EIQR\nMa*** · BEWL-OG36-TSYW\nЛил*** · CJ7Q-SWHF-TMKA\nDark*** · FNLI-TSNM-3OBF\nКир*** · TEZF-PZSA-KZOB\nBygg*** 🩻. · P5Y3-V4RH-5QNG\nMar*** Z. · JGB6-K7XJ-EJH7\nУль*** ㅤ. · SQQD-R2SS-QS23\nСте*** Г. · TWSN-YSIM-VA34\nYumi*** · YREC-CBQH-TEWJ\nАрт*** · F5ZI-HHOM-LTLT\nДмит*** · VK5D-LXPU-VQLW\nEle*** R. · 2PLJ-2Z4K-G4C4\nРасс*** · YHC7-LBLP-AIE4\n347*** · 2KA4-Q27C-TBUM\nKat*** P. · 3CFL-V5FE-IFD4\nЛюдм*** Б. · CJKQ-WIDF-W5TL\nалд*** · AYBZ-FYE6-ESO6\nАрт*** .. · 7YSD-L2S6-346E\nАлек*** · M7BR-36ZI-MTVX\nnass*** · FFIO-PGOY-SCRK\nМар*** · F5KR-FSSP-YLF3\nром*** · JYLC-N4HR-AD4E\nHU*** · DL7D-BJBH-5HQD\nСе*** Б. · VXRT-MMUV-4LP7\nDi*** · DRKN-CLCB-CWZP\n🇷🇺*С*** · DQQ3-HVRQ-IFTQ\n《[{<*** · WLNK-WFYG-35SN\n*** · RA7J-76NO-VUXO\nМарг*** · 5VCM-5ESL-SLNC\nD*** V. · KELR-KH7I-UZEL\n🅰🅻🅴🆇*** · AWOT-OQCA-34QA\nKонс*** · FCRL-X5EV-EPUU\n<Féè*** · A7BA-DYQN-CKIE\nOly*** · 7A3R-P6VL-DTCT",
+     "collapsed": true
+    },
+    "\n\n",
+    {
+     "type": "custom_emoji",
+     "text": "🔍",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "text_link",
+     "text": "Сертификат розыгрыша №07F5FCA56680",
+     "href": "https://www.randomdraws.com/cert/arjhfapw"
+    },
+    ": введи код своего билета — сервис покажет результат. Коды — в боте, в разделе «Розыгрыш».\n\n",
+    {
+     "type": "custom_emoji",
+     "text": "📞",
+     "document_id": ""
+    },
+    " Победителям техники в течение 24 часов напишет ",
+    {
+     "type": "mention",
+     "text": "@duckvpns_support"
+    },
+    ". Годовая подписка уже начислена — делать ничего не нужно.\n\n",
+    {
+     "type": "custom_emoji",
+     "text": "⚠️",
+     "document_id": ""
+    },
+    " Пишем только с ",
+    {
+     "type": "mention",
+     "text": "@duckvpns_support"
+    },
+    " и никогда не просим оплату, данные карты или коды из СМС.\n\n",
+    {
+     "type": "custom_emoji",
+     "text": "🎃",
+     "document_id": ""
+    },
+    " Спасибо всем, кто участвовал!\n\nНаш бот: ",
+    {
+     "type": "text_link",
+     "text": "DUCK VPN",
+     "href": "http://t.me/DuckVPN_robot"
+    },
+    "\nПомощь: ",
+    {
+     "type": "mention",
+     "text": "@duckvpns_support"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "custom_emoji",
+     "text": "🏆",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "bold",
+     "text": "Итоги Хэллоуин-розыгрыша"
+    },
+    {
+     "type": "plain",
+     "text": "\n\nПобедителей выбрал независимый сервис "
+    },
+    {
+     "type": "link",
+     "text": "randomdraws.com"
+    },
+    {
+     "type": "plain",
+     "text": " — не мы.\n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🎁",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "bold",
+     "text": "Техника"
+    },
+    {
+     "type": "plain",
+     "text": "\n👑 iPhone Duo — мона*** · "
+    },
+    {
+     "type": "code",
+     "text": "WRAW-WHQA-37H7"
+    },
+    {
+     "type": "plain",
+     "text": "\n🕷 iPhone 18 Pro — Eliz*** · "
+    },
+    {
+     "type": "code",
+     "text": "WRM2-BKPJ-SMSZ"
+    },
+    {
+     "type": "plain",
+     "text": "\n🎃 Apple Watch S12 — Мар*** Г. · "
+    },
+    {
+     "type": "code",
+     "text": "HF4P-2BIT-24YN"
+    },
+    {
+     "type": "plain",
+     "text": "\n🦇 AirPods Pro 3 — VIK *** · "
+    },
+    {
+     "type": "code",
+     "text": "D2YF-RE2J-B44A"
+    },
+    {
+     "type": "plain",
+     "text": "\n👻 AirPods 5 — Оле*** · "
+    },
+    {
+     "type": "code",
+     "text": "2CL3-MN5N-PBA5"
+    },
+    {
+     "type": "plain",
+     "text": "\n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "📅",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "bold",
+     "text": "Годовая подписка — 50 победителей"
+    },
+    {
+     "type": "plain",
+     "text": "\n"
+    },
+    {
+     "type": "blockquote",
+     "text": "Сер*** · XQD5-BSTJ-PIJ7\nHm*** · PRB7-KSBS-2KE6\nᅠs*** · 3HLP-3UTN-RGEE\nテレ*** ブ. · HATU-7UPL-ORLG\ntoxi*** · 3XJJ-QXFY-BYZC\nВеро*** Х. · TZNK-6JWR-UNJE\nPro*** M. · ZVK7-F6JJ-UQNI\nGal*** · EJGI-VEVD-E6BE\nЕвге*** · ZL4B-OVIA-FA3R\nсане*** · KOTK-CJDG-XBYG\nАли *** Д. · K7OO-BYWD-YFUB\nИри*** Ш. · LTGC-X2DX-MEDW\nИго*** И. · T4QO-4XKH-YW2A\nDOC *** · JTYQ-RBYH-YXR5\nFI*** · 6UFC-W44R-NBKQ\nХьюг*** · KYM7-4TQG-EIQR\nMa*** · BEWL-OG36-TSYW\nЛил*** · CJ7Q-SWHF-TMKA\nDark*** · FNLI-TSNM-3OBF\nКир*** · TEZF-PZSA-KZOB\nBygg*** 🩻. · P5Y3-V4RH-5QNG\nMar*** Z. · JGB6-K7XJ-EJH7\nУль*** ㅤ. · SQQD-R2SS-QS23\nСте*** Г. · TWSN-YSIM-VA34\nYumi*** · YREC-CBQH-TEWJ\nАрт*** · F5ZI-HHOM-LTLT\nДмит*** · VK5D-LXPU-VQLW\nEle*** R. · 2PLJ-2Z4K-G4C4\nРасс*** · YHC7-LBLP-AIE4\n347*** · 2KA4-Q27C-TBUM\nKat*** P. · 3CFL-V5FE-IFD4\nЛюдм*** Б. · CJKQ-WIDF-W5TL\nалд*** · AYBZ-FYE6-ESO6\nАрт*** .. · 7YSD-L2S6-346E\nАлек*** · M7BR-36ZI-MTVX\nnass*** · FFIO-PGOY-SCRK\nМар*** · F5KR-FSSP-YLF3\nром*** · JYLC-N4HR-AD4E\nHU*** · DL7D-BJBH-5HQD\nСе*** Б. · VXRT-MMUV-4LP7\nDi*** · DRKN-CLCB-CWZP\n🇷🇺*С*** · DQQ3-HVRQ-IFTQ\n《[{<*** · WLNK-WFYG-35SN\n*** · RA7J-76NO-VUXO\nМарг*** · 5VCM-5ESL-SLNC\nD*** V. · KELR-KH7I-UZEL\n🅰🅻🅴🆇*** · AWOT-OQCA-34QA\nKонс*** · FCRL-X5EV-EPUU\n<Féè*** · A7BA-DYQN-CKIE\nOly*** · 7A3R-P6VL-DTCT",
+     "collapsed": true
+    },
+    {
+     "type": "plain",
+     "text": "\n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🔍",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Сертификат розыгрыша №07F5FCA56680",
+     "href": "https://www.randomdraws.com/cert/arjhfapw"
+    },
+    {
+     "type": "plain",
+     "text": ": введи код своего билета — сервис покажет результат. Коды — в боте, в разделе «Розыгрыш».\n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "📞",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " Победителям техники в течение 24 часов напишет "
+    },
+    {
+     "type": "mention",
+     "text": "@duckvpns_support"
+    },
+    {
+     "type": "plain",
+     "text": ". Годовая подписка уже начислена — делать ничего не нужно.\n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "⚠️",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " Пишем только с "
+    },
+    {
+     "type": "mention",
+     "text": "@duckvpns_support"
+    },
+    {
+     "type": "plain",
+     "text": " и никогда не просим оплату, данные карты или коды из СМС.\n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🎃",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " Спасибо всем, кто участвовал!\n\nНаш бот: "
+    },
+    {
+     "type": "text_link",
+     "text": "DUCK VPN",
+     "href": "http://t.me/DuckVPN_robot"
+    },
+    {
+     "type": "plain",
+     "text": "\nПомощь: "
+    },
+    {
+     "type": "mention",
+     "text": "@duckvpns_support"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 244,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 192,
+      "emoji": "🤔"
+     },
+     {
+      "type": "emoji",
+      "count": 59,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 38,
+      "emoji": "👻"
+     },
+     {
+      "type": "emoji",
+      "count": 23,
+      "emoji": "🤯"
+     },
+     {
+      "type": "emoji",
+      "count": 15,
+      "emoji": "🔥"
+     },
+     {
+      "type": "emoji",
+      "count": 8,
+      "emoji": "😁"
+     },
+     {
+      "type": "emoji",
+      "count": 6,
+      "emoji": "🥰"
+     },
+     {
+      "type": "emoji",
+      "count": 6,
+      "emoji": "👏"
+     }
+    ]
+  },
+  {
+   "id": 100,
+   "type": "message",
+   "date": "2026-11-10T10:16:48",
+   "date_unixtime": "1794280608",
+   "edited": "2026-11-18T10:36:47",
+   "edited_unixtime": "1794973007",
+   "from": "DUCK VPN | Новости",
+   "from_id": "channel1442059727",
+   "text": "За последние пару дней участились блокировки серверов.\n\nВосстанавливаем все изо всех сил. \n\nСпасибо, что вы с нами 💗\n\n—-\n\nВсе работает штатно.",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "За последние пару дней участились блокировки серверов.\n\nВосстанавливаем все изо всех сил. \n\nСпасибо, что вы с нами 💗\n\n—-\n\nВсе работает штатно."
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 2406,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 516,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 293,
+      "emoji": "🥰"
+     },
+     {
+      "type": "emoji",
+      "count": 288,
+      "emoji": "🤯"
+     },
+     {
+      "type": "emoji",
+      "count": 145,
+      "emoji": "🤔"
+     },
+     {
+      "type": "emoji",
+      "count": 74,
+      "emoji": "👻"
+     },
+     {
+      "type": "emoji",
+      "count": 71,
+      "emoji": "⚡"
+     },
+     {
+      "type": "emoji",
+      "count": 52,
+      "emoji": "👏"
+     },
+     {
+      "type": "emoji",
+      "count": 51,
+      "emoji": "🔥"
+     },
+     {
+      "type": "emoji",
+      "count": 34,
+      "emoji": "😁"
+     }
+    ]
+  },
+  {
+   "id": 101,
+   "type": "message",
+   "date": "2026-12-14T12:43:16",
+   "date_unixtime": "1797226996",
+   "edited": "2026-12-14T12:49:25",
+   "edited_unixtime": "1797227365",
+   "from": "DUCK VPN | Новости",
+   "from_id": "channel1442059727",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 27446,
+   "width": 1280,
+   "height": 436,
+   "text": "У Meta (Instagram, WhatsApp и др) наблюдаются проблемы.  \n\nVPN работает в штатном режиме.",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "У Meta (Instagram, WhatsApp и др) наблюдаются проблемы.  \n\nVPN работает в штатном режиме."
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 409,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 138,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 79,
+      "emoji": "🤯"
+     },
+     {
+      "type": "emoji",
+      "count": 32,
+      "emoji": "🤔"
+     },
+     {
+      "type": "emoji",
+      "count": 27,
+      "emoji": "🔥"
+     },
+     {
+      "type": "emoji",
+      "count": 12,
+      "emoji": "👻"
+     },
+     {
+      "type": "emoji",
+      "count": 7,
+      "emoji": "👏"
+     },
+     {
+      "type": "emoji",
+      "count": 6,
+      "emoji": "⚡"
+     }
+    ]
+  },
+  {
+   "id": 102,
+   "type": "message",
+   "date": "2026-12-29T17:01:40",
+   "date_unixtime": "1798538500",
+   "edited": "2026-12-30T00:54:44",
+   "edited_unixtime": "1798566884",
+   "from": "DUCK VPN | Новости",
+   "from_id": "channel1442059727",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 137473,
+   "width": 1254,
+   "height": 1254,
+   "text": [
+    "🎄 ",
+    {
+     "type": "bold",
+     "text": "Новогодняя распродажа"
+    },
+    "\n\nСегодня мы запускаем СУПЕР-АКЦИЮ этого года. \n\nСкидки до ",
+    {
+     "type": "bold",
+     "text": "−51%"
+    },
+    " ",
+    {
+     "type": "custom_emoji",
+     "text": "😎",
+     "document_id": ""
+    },
+    "\n\nТаких цене НЕ БЫЛО даже на Черную Пятницу.\n\n",
+    {
+     "type": "bold",
+     "text": "Вместо 249 ₽ в месяц"
+    },
+    "\n🔥 ",
+    {
+     "type": "bold",
+     "text": "Год — 121 ₽/мес (−51%)"
+    },
+    "\n🔥 ",
+    {
+     "type": "bold",
+     "text": "Полгода — 155 ₽/мес (−38%)"
+    },
+    "\n\nЗафиксируйте цену на год!\n",
+    {
+     "type": "bold",
+     "text": "Это самая большая скидка этого года. "
+    },
+    "\n\nСейчас целый год VPN обойдётся вам дешевле, чем 6 месяцев по обычной цене.\n\n",
+    {
+     "type": "bold",
+     "text": "Один раз оплатили и спокойно пользуетесь весь год."
+    },
+    "\n\n👉",
+    {
+     "type": "text_link",
+     "text": " ",
+     "href": "https://t.me/DuckVPN_robot?start"
+    },
+    {
+     "type": "text_link",
+     "text": "Приобрести / продлить подписку",
+     "href": "https://t.me/DuckVPN_robot?start=q"
+    },
+    "\n\nС наступающим Новым годом! 🎄"
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "🎄 "
+    },
+    {
+     "type": "bold",
+     "text": "Новогодняя распродажа"
+    },
+    {
+     "type": "plain",
+     "text": "\n\nСегодня мы запускаем СУПЕР-АКЦИЮ этого года. \n\nСкидки до "
+    },
+    {
+     "type": "bold",
+     "text": "−51%"
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "custom_emoji",
+     "text": "😎",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": "\n\nТаких цене НЕ БЫЛО даже на Черную Пятницу.\n\n"
+    },
+    {
+     "type": "bold",
+     "text": "Вместо 249 ₽ в месяц"
+    },
+    {
+     "type": "plain",
+     "text": "\n🔥 "
+    },
+    {
+     "type": "bold",
+     "text": "Год — 121 ₽/мес (−51%)"
+    },
+    {
+     "type": "plain",
+     "text": "\n🔥 "
+    },
+    {
+     "type": "bold",
+     "text": "Полгода — 155 ₽/мес (−38%)"
+    },
+    {
+     "type": "plain",
+     "text": "\n\nЗафиксируйте цену на год!\n"
+    },
+    {
+     "type": "bold",
+     "text": "Это самая большая скидка этого года. "
+    },
+    {
+     "type": "plain",
+     "text": "\n\nСейчас целый год VPN обойдётся вам дешевле, чем 6 месяцев по обычной цене.\n\n"
+    },
+    {
+     "type": "bold",
+     "text": "Один раз оплатили и спокойно пользуетесь весь год."
+    },
+    {
+     "type": "plain",
+     "text": "\n\n👉"
+    },
+    {
+     "type": "text_link",
+     "text": " ",
+     "href": "https://t.me/DuckVPN_robot?start"
+    },
+    {
+     "type": "text_link",
+     "text": "Приобрести / продлить подписку",
+     "href": "https://t.me/DuckVPN_robot?start=q"
+    },
+    {
+     "type": "plain",
+     "text": "\n\nС наступающим Новым годом! 🎄"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 101,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 38,
+      "emoji": "🔥"
+     },
+     {
+      "type": "emoji",
+      "count": 19,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 7,
+      "emoji": "😁"
+     },
+     {
+      "type": "emoji",
+      "count": 6,
+      "emoji": "🤔"
+     },
+     {
+      "type": "emoji",
+      "count": 4,
+      "emoji": "🥰"
+     },
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "👻"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "⚡"
+     }
+    ]
+  }
+ ]
+}
